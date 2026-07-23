@@ -2,7 +2,7 @@ services:
   - type: web
     name: irreplaceable-podcast-chatbot
     runtime: python
-    buildCommand: pip install -r requirements.txt && python ingest.py
+    buildCommand: pip install -r requirements.txt && python -u ingest.py
     startCommand: streamlit run chatbot.py --server.port $PORT --server.address 0.0.0.0
     envVars:
       - key: ANTHROPIC_API_KEY
