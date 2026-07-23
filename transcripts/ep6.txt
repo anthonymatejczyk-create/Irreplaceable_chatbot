@@ -1,0 +1,489 @@
+Anthony Matejczyk (00:00.866)
+Hello and welcome to irreplaceable the podcast that focuses on the human traits that are needed to win in the age of AI. guest for today's episode is Jason Wenk. He's the CEO and founder of Altruist. Altruist is a digital first custodian and platform tailored for individual independent pardon me I'm going start again. Altruist I can edit this. Altruist is a digital first
+
+custodian and platform tailored for independent financial advisors and is making AI a big part of its value proposition to its customers. So Jason, that's kind of a pithy introduction. I wanted to give you a chance to introduce yourself and tell us what you've done with Altruist.
+
+Jason Wenk (00:48.382)
+Well, thanks for Tony for having me. think it's an exciting time to be building AI products for a little bit of backstory. I started my career around 25 years ago and spent a fair bit of time working with genetic algorithms. We're trying to build basically research tools. Oftentimes we'd be looking at, I would say like,
+
+Anthony Matejczyk (00:54.011)
+time to be building AI products for a little bit of back...
+
+Anthony Matejczyk (01:01.282)
+years ago and spent a fair bit of time working with genetic algorithms.
+
+basically research tools, oftentimes we'd be looking at, I would say like tens of thousands of factors to do daily factor analysis, but we'd want the algorithm to kind of rewrite itself. And so, and so some of these things I would say that we want to do, whether it be genetic algorithms or if it
+
+Jason Wenk (01:17.934)
+tens of thousands of factors to do daily factor analysis, but we'd want the algorithm to of rewrite itself. And so, anyways, some of these things I would say that we want to do, whether it be genetic algorithms or if it was things like neural networks, the hardware wasn't there. You didn't have chips that properly worked for this. So there's a whole bunch of kind of limitations because of the infrastructure support, know, advanced
+
+Anthony Matejczyk (01:36.5)
+hardware wasn't there. You have chips that properly work for this. Yes, there's a whole bunch of kind of limitations because of the infrastructure support, you know, large models. All of that's completely changed in the past, you know, two to three years, very specifically, I think.
+
+Jason Wenk (01:47.63)
+large models, all of that's completely changed in the past, you know, two to three years, very specifically, think probably starting with like five or six years ago with machine learning, advancing and becoming very powerful. But you know, now, think, you know, almost everybody, well, you know, everybody, but 600 million people to my last understanding are using some form of AI pretty regularly. as simple as like a, app on their phone.
+
+Anthony Matejczyk (01:58.156)
+probably starting like five or six years ago with machine learning advancing and becoming very powerful. now I think almost everybody, well, everybody, but 600 million people to my last understanding are using some form of AI pretty regularly. It's simple as like an F on their phone.
+
+Jason Wenk (02:16.694)
+So yeah, so I think the time is fun to be building and you're happy to go deeper into altruistic kind of what we're building. I'll follow your lead on where you want me to start.
+
+Anthony Matejczyk (02:16.962)
+Sure, so you know my first question I think relates to you know I think about your mission of empowering financial advisors you know and not necessarily with the goal of replacing them with an AI capability is that a fair statement
+
+Jason Wenk (02:45.09)
+Totally, yeah. Yeah, I think, so to give some examples of the things that, mean, obviously, in our case, we're using AI in many different ways, so internally, how we build the company, how we interact with our team, we use it for compliance, we use it for customer support, we use it for engineering, we use it for creative purposes, so it's a huge part of our internal operations. And then obviously, we're building products for
+
+Anthony Matejczyk (02:45.334)
+Totally, yeah. I think some examples of the things that I noticed in our case, we're using AI in many different ways. Internally, how we build the company, how we interact with our team. We use it for
+
+Compliance we use it for customer support. We use it for engineering We do for creative purposes. So it's a it's a huge part of our internal operations And then obviously we're building products for our customers, which as you mentioned our independent financial advisors So trying to find ways to make them even better at what you know, they do so give better advice be able to do it with higher precision Be able to do it at a larger degree of scale
+
+Jason Wenk (03:14.67)
+our customers, which as you mentioned, are independent financial advisors. So trying to find ways to make them even better at what they do. So give better advice, be able to do it with a higher degree of precision, be able to do it at a larger degree of scale, which oftentimes means they're able to serve clients that perhaps historically would have been challenging for them to support.
+
+Anthony Matejczyk (03:33.1)
+Which oftentimes means they're able to serve clients that perhaps historically would have been challenging for them to support. usually this is going to be because they couldn't earn enough revenue or if the client didn't have enough assets. with AI you can augment yourself and really do great work for a larger number of people, which I find most independent financial advisors.
+
+Jason Wenk (03:40.878)
+And usually this is going to be because they couldn't earn enough revenue or if the client didn't have enough assets, but you know with AI you can augment yourself and really do great work for a larger number of people which I find most independent financial advisors is a huge part of why they started doing this for a career is to help people in many cases to help people
+
+Anthony Matejczyk (03:56.322)
+is a huge part of why they started doing this for a career is to help people. In many cases, to help people who don't always have access to great advice. And so I think there's a, yeah, we have different use cases. And yeah, think none of these are designed to completely replace humans. They're to make it to where, as an advisor, the best use case I can give is a real one that I use personally.
+
+Jason Wenk (04:04.622)
+who don't always have access to great advice. And so I think there's a, yeah, let me have different use cases. And yeah, think the, of these are designed to completely replace humans. They're designed to make it to where, as an advisor, the best use case I can give is a real one that I use personally. I still have eight families that I still work with today. I once upon a time was a practicing financial planner.
+
+Anthony Matejczyk (04:24.86)
+I have eight families that I still work with today. I once by the time was a practicing planner. And these are folks that I've in most cases worked with for 15 to 20 years. So I've known them for a long time, kind of a big part of their lives. And unfortunately, when you have those long 10 years, that means we all are.
+
+Jason Wenk (04:34.35)
+And these are folks that I've in most cases worked with for 15 to 20 years. So I've known them for a long time kind of big part of their lives and Unfortunately when you have those long ten years that means we all are 15 to 20 years older than we were when we met and one of my clients recently found out that they had terminal cancer Non-treatable and they had in the neighborhood of six months to live
+
+Anthony Matejczyk (04:50.594)
+15 to 20 years older than we were. Yes. And one of my clients recently found out that they terminal cancer, non treatable, they had in the neighborhood of six months to live. It was a really interesting conversation when they reached out to let me know. So husband wife, they lived in Illinois and they had a lot of concerns around how their estate would.
+
+Jason Wenk (05:03.968)
+It was a really interesting conversation when they reached out to let me know. So husband, wife, they lived in Illinois. And they had a lot of concerns around how their estate would settle out, specifically because in the state of Illinois, there's unusual estate tax. It's smaller exemptions, larger tax amounts than many other states. And so what's interesting is I'd say that during the call, we talked about a few of these.
+
+Anthony Matejczyk (05:14.944)
+settle out specifically because in the state of illinois there's unusual state tax smaller exemptions larger tax amounts than many other states it's what's interesting is that during the call you know we talked about a few of these you know kind of like concerns they had but to be honest the majority of the call we just shared a good cry
+
+Jason Wenk (05:32.89)
+know, of like concerns they had, to be honest, the majority of the call, we just shared a good cry. Like a very human reaction to people that you've gotten to know for decades. And when we hung up, of course, my AI, in our case, we have a product called Hazel. So Hazel was in that meeting with me. Hazel has a whole bunch of context. Hazel has access to 20 years worth of emails, or however many years I've worked with this client.
+
+Anthony Matejczyk (05:40.002)
+a very human reaction to people that you've gotten to know for decades. When we hung up, of course, my AI in our case, we have a product called Hazel. So Hazel was in that meeting with me. Hazel has a whole bunch of context. Hazel has access to 20 years worth of emails or however many years I've worked with this client.
+
+Jason Wenk (06:02.122)
+every note I've ever taken, whether it be a handwritten note scanned into a system or a typed in note into a CRM, has all of the data of their accounts, beneficiaries, so lots of different information and context very specifically for this client and the relationship that we've had for a long time. And so I was able to very quickly after the meeting actually create the work product that the client was requesting, which was, what do we do?
+
+Anthony Matejczyk (06:02.434)
+Every note I've ever taken, whether it be a handwritten note scanned into a system or a typed in note into a CRM, has all of the data of their accounts, beneficiaries, lots of different information and context very specifically for this client and the relationship that we've had for a long time. And so I was able to very quickly after the meeting actually create the work product that the client was requesting, which was, what do we do?
+
+Jason Wenk (06:30.72)
+Is there anything we need to change with our accounts or our trust or the titling of our assets to make sure that we're maximizing the exemptions we have to avoid state of Illinois in particular state taxes, but even broader federal state taxes. And it was able to craft a perfect response email in about 30 seconds to this client. It had empathy, knew my tone, knew how I wrote, knew about how this relationship was, but it also had all of the facts because
+
+Anthony Matejczyk (06:31.01)
+Is there anything we need to change with our accounts or the our trust or the titling of our assets to make sure that we're maximizing the exemptions we have to avoid state of Illinois in particular state taxes, even broader federal state taxes. It was able to craft a perfect response email in about 30 seconds to client had empathy knew my tone knew how I wrote knew how this relationship was. But it also had all of the facts because in the case of
+
+Jason Wenk (06:59.988)
+in the case of Hazleton AI system, very much tailored for financial advice. So it's not going to have the same level of hallucination that a broad generic LLM might have. And it was able to craft again this perfect sort of to-do list. Here's the conversation you should have with your attorney. Here's some ideas that you might want to broach with them. Here's the conversation you want to have with your CPA. And here's some things you can let them know that we're doing with your accounts here at Altruist.
+
+Anthony Matejczyk (07:00.974)
+Hazelton AI system very much tailored for financial advice. Yes. So it's not going to have the same level of hallucination that a broad generic LLM might have. It was able to craft again this perfect sort of to do list. Here's the conversation you should have with your attorney. Here's some ideas that you might want to broach with them. Here's the conversation you will have with your, your CPA. And here's some things you can let them know that we're doing with your accounts here at Altruist.
+
+And here's some of the things you might want to talk about with your family, which are much more personal in nature. And I was able to send this off again almost immediately, again, 30 seconds, 45 seconds of the meeting ending. So when I share the example, in no way does AI replace.
+
+Jason Wenk (07:29.344)
+And here's some of the things you might want to talk about with your family, which are much more personal in nature. And I was able to send this off again almost immediately, again, 30 seconds, 45 seconds of the meeting ending. So when I share that example, in no way does AI replace the human. And in no way would an AI agent by itself be able to do what
+
+Anthony Matejczyk (07:50.092)
+the human and in no way would an AI agent by itself be able to do what those clients confide in me, right? That's very human connection relationship that was established.
+
+Jason Wenk (07:54.508)
+those clients confided in me, right? That's very human connection and relationship that was established over many years. So I think for me, the best cases of AI use are where it functions much like this example I share here, where it takes care of that very tactical functional work that needs to be done. And it lets the humans do the things that we're very uniquely well suited for, which is connecting with other humans.
+
+Anthony Matejczyk (07:59.872)
+many years. So I think for me the best cases of AI use are where it functions much like this example as you're here where it takes care of the very tactical functional work that needs to be done and it lets the humans do the things that we're very uniquely well suited for which is connecting with other humans. yeah and I was curious about the the specifics
+
+of the broader use case of registered investment advisors, independent advisors. They have unique needs. And you mentioned some of those already in this example you provided. What are some of the other, call it important needs that RIAs have, registered investment advisors, maybe others who are more generic users of AI, or even in corporate settings?
+
+Jason Wenk (08:55.094)
+Yeah, I mean, think one of the limitations that we have if we're, really I'd say any service professional is time. Time is an awful, awfully difficult constraint, right? The laws of physics are undefeated here. But what I mean by that is I think most financial planners, if you were to ask them, what does great financial planning look like?
+
+Anthony Matejczyk (08:55.52)
+Yeah, I mean, think one of the limitations that we have if we're in any service professional is time. Time is an awful, often difficult constraint, right? Right. laws of physics are here.
+
+Jason Wenk (09:24.278)
+Imagine you had one client and you were going to optimize everything you possibly could to drive the best possible outcomes and the best possible experience, the most proactive service. What would that look like and have them really detail that out? What they would likely end up doing is they would run through examples of what great planning looked like. So it might be things like, I would start with
+
+Anthony Matejczyk (09:27.298)
+And you were.
+
+Anthony Matejczyk (09:33.762)
+the most proactive service, what would that look like and have them really detail that out? What they would likely end up doing, they would run through examples of what great planning looks like. So it be things like, I would start with a detailed budget for every client, just to make sure I really understood how they were really spending money and see if there's any opportunities to get more from the cash flow that they have.
+
+Jason Wenk (09:50.754)
+detailed budget for every client just to make sure I really understood how they were really spending money and see if there's any opportunities to get more from the cash flow that they have. Then I'd look at their savings rate. I'd make sure every dollar that they're saving is going into the right place. Are they maximizing their corporate retirement plan that has a specific match? Are they using Roth IRAs versus traditional IRAs?
+
+Anthony Matejczyk (10:01.74)
+Then I'd look at their savings rate. Make sure every dollar that they're saving is going into the right place. Are they maximizing their corporate retirement plan that has a specific match? Are they using Roth IRAs versus traditional IRAs? Do they have children? Should they be putting money into 529 plans versus an UGMA or UGMA account? And these are all kind of like simple things, But this is savings rate planning. And then you keep going on.
+
+Jason Wenk (10:18.638)
+Do they have children? Should they be putting money into 529 plans versus, you know, an UGMA or UTMA account? And these are all kind of like simple things, right? But this is, you know, savings rate planning. And then you keep going on. I imagine this list would become, you know, 20 plus things, including things that most planners know they should do but probably don't. And this could be things like, I would review if I just one client, I would review all of their insurances.
+
+Anthony Matejczyk (10:45.474)
+So not just their health insurance or their life insurance, but their property and casualty insurance. Make sure they are paying for duplicative insurance. Make sure they're not underinsured on their home.
+
+Jason Wenk (10:46.296)
+So not just their health insurance and their life insurance, but their property and casualty insurance. Make sure that they aren't paying for duplicative insurance. Make sure they're not underinsured on their home. Make sure if they have a need for an umbrella policy, they have one, it's the appropriate amount. Make sure the rates on all of these policies are the most advantageous for the client possible. And so you can kind of get an idea like great, great planning is very comprehensive.
+
+Anthony Matejczyk (10:59.298)
+make sure if they have a need for an umbrella policy, they have one, it's the appropriate amount, make sure the rates on all of these policies are the most advantageous for the client possible. And so you can kind of get an idea like great, great planning is very comprehensive. Yes. And it covers many vectors of one's life. Now, unfortunately, that would take a lot of time.
+
+Jason Wenk (11:16.086)
+And it covers many vectors of one's life. Now, unfortunately, that would take a lot of time. And if you were to do that level of planning, you might be limited by time to serving 20 or 30 clients. And of course, if you're limited to 20 or 30 clients, and you're also trying to pay for your own lifestyle and take care of your family and do your own savings, you might back into that and say,
+
+Anthony Matejczyk (11:22.178)
+Yeah. And if you were to do that level of planning, you might be limited by time to serving 20 or 30 clients. And of course, if you're limited to 20 or 30 clients, and you're also trying to pay for your own lifestyle and take care of your family and your own savings, you might back into that and say, gosh, I can't serve anybody who doesn't pay me at least $20,000 or $25,000 a year.
+
+Jason Wenk (11:43.758)
+gosh, I can't serve anybody who doesn't pay me at least 20 or $25,000 a year. And that, course, would make financial great planning and advice inaccessible for the vast majority of people. So with AI, what's really interesting is we can enable all those things, right? We can actually make it very much proactive so you can build agents that are experts in certain things. So you can build an agent that's an expert in insurance, an agent that's an expert in budgeting.
+
+Anthony Matejczyk (11:50.018)
+And that, course, would make financial great planning and advice inaccessible for the vast majority of people. So with AI, what's really interesting is we can enable all those things, right? We can actually make it very much proactive. So you can build agents that are experts in certain things. So you can build an agent that's an expert in insurance, an agent that's an expert in budgeting, right? And you can make an agent that's an expert in investment allocation and on and on. So.
+
+Jason Wenk (12:11.758)
+Right, you can make an agent that's an expert in investment allocation and on and on. So, that's really the nature of the Hazel tool that we've built for advisors is a sort of collection of agents approach that as we continue evolving and building new agents on the core platform, advisors will be able to enable all of these different vectors of great service to clients, do it at scale so that clients, you know, they're not limited to 20 or 30 families, they could serve two or 300 if they want.
+
+Anthony Matejczyk (12:18.946)
+That's really the nature of the Hagle tool that we built for advisors is this sort of collection of agents approach that as we continue evolving and building new agents on the core platform, advisors will be able to enable all of these different vectors of great service to clients, do it at scale so that clients, you know, not limited to 20 or 30 families, they can serve two or 300 if they want.
+
+Jason Wenk (12:41.454)
+this might allow them to bring that accessibility cost way down. Instead of it being 20 to $25,000 a year, perhaps they could do this for $5,000 a year. They end up having a better business, clients have better, more comprehensive planning and advice, and everybody's also going to do this with lot less likelihood of burnout because there's a lot less just kind of human grind staring at spreadsheets and doing manual labor. You're letting these expert systems do a lot of this for you.
+
+Anthony Matejczyk (12:41.922)
+This might allow them to bring that accessibility cost way down. Instead of it being 20 to $25,000 a year, perhaps they could do this for $5,000 a year. They end up having a better business, clients have better, more comprehensive planning and advice. And everybody's also going to do this with a less likelihood of burnout, because there's a lot less just kind of human grind, staring at spreadsheets, and doing manual labor. You're letting these expert systems do a lot of this for you.
+
+You know, that's interesting because I think about the, if I'm, and I'm not, but if I were an RIA, obviously you want to grow your assets under management, you want to grow the number of clients, etc. However, RIAs that I know, you know, like you said, they're first sort of...
+
+principle is to serve their serve as best they can their their clients. I think what I'm hearing you say is because of the AI as a capability to sort of broaden the waterfront of things we can look at more quickly, that it allows for providing that broader, more deep service, but at a scale that allows you to take on more clients. You know, the key though is how do you understand their unique needs, right? But if presumably if you have more time to do that, you're able to do that with a broader client base. So it's really interesting, you
+
+value proposition. You know, I think about that, you know, the reality though, you know, they're sort of a an arms race, I would think, in the AI world right now. And I'm certain there are competitors to to Hazel out there.
+
+how do you think about call it staying ahead of the curve so your RIAs who are platformed on Altruist they want to continue to use Hazel and become you know fans and you know want to evangelize its capabilities you know versus the others that are out there. So I'm a huge fan of competition I just think in general entrepreneurship should be
+
+Jason Wenk (14:30.446)
+So I'm a huge fan of competition. I just think in general, entrepreneurship should be, I don't know if celebrate is the right term, but it should be certainly promoted. We need more people to ask the tough principle questions of, there must be a better way, or this doesn't seem quite right. I'd like to fix this problem. So I think just like the broader AI applications,
+
+Anthony Matejczyk (14:39.506)
+Celebrate is the right term, but it should be certainly promoted. We need more people to ask the tough principle questions of There must be a better way or this doesn't seem quite right. I'd like to fix this problem So I think just like the broader AI applications We have society benefits if there's more than just Google and Apple or something you're like we need to have
+
+Jason Wenk (14:58.722)
+We have society benefits if there's more than just Google and Apple or something, right? We need to have at least a half dozen frontier models. We need to have dozens of open source models and hundreds if not thousands of vertical platform businesses. So in other words, AI specifically for accountants or specifically for consultants or specifically for financial advisors and so on and so forth.
+
+Anthony Matejczyk (15:06.228)
+at least a half dozen frontier models, we need to have dozens of open source models, hundreds if not thousands of vertical platform businesses. So in other words, AI specifically for accountants or specifically for consultants or specifically for financial advisors and so on and so forth. And even within those verticals, more competition is better for everybody.
+
+Jason Wenk (15:28.222)
+And even within those verticals, like more competition is better for everybody. The areas that I think were somewhat uniquely suited is that if you, if I isolated Hazel's benefits as an example, one of the things that would happen is Hazel would enable an advisor to serve a lot more clients at the things that are planning and service and responsiveness oriented.
+
+Anthony Matejczyk (15:33.89)
+The areas that I think were uniquely suited is that if you, if I isolated Hazel's benefits as an example, one of the things that would happen is Hazel would enable an advisor to serve a lot more clients at the things that are planning and service and response-oriented. I see. And to your point, that might help them acquire a lot more clients.
+
+Jason Wenk (15:55.584)
+And to your point, that might help them acquire a lot more clients. Now, the challenge, of course, is that when you acquire those clients, you eventually have to open an account for them. You have to transfer their money into the account. You need to build an investment strategy. Ideally, you need to deploy it with some sophistication around tax management and cash management. Those clients are going to have
+
+Anthony Matejczyk (16:00.482)
+Now the challenge of course is that when you apply to those clients, you eventually have to open an account for them. You have to transfer their money into the account. You need to build an investment strategy. Ideally, you need to deploy it with some sophistication around tax management and cash management. Those clients are going to have eventually at some point some ongoing cash needs, whether that's contributions with automatic investment or could be distributions. could eventually become required middle distribution.
+
+Jason Wenk (16:19.562)
+Eventually at some point, some ongoing cash needs, so whether that's contributions with automatic investment or could be distributions, could eventually become required minimum distributions, qualified charitable distributions, and so on, and so on, and so on.
+
+Anthony Matejczyk (16:31.315)
+qualified charitable distributions and so on and so on. So the challenge is if the AI is so good that it just gives you a bunch more clients but if your custodial platform is very antiquated you've got a big mismatch here you've got you're not going to create a bottleneck and I think you know most great consultants I know one of the areas that they typically focus on is where's the bottlenecks and how do we fix the bottlenecks.
+
+Jason Wenk (16:35.042)
+So the challenge is if the AI is so good that it just gets you a bunch more clients, but if your custodial platform is very antiquated, you've got a big mismatch here. You've got, you're now going to create a bottleneck. And I think, you know, most great consultants I know, one of the areas that they typically focus on is where's the bottlenecks and how do we fix the bottlenecks? And I think where we've tried to build our platform is we want a, an infrastructure kind of wealth platform in the core altruist business that is frictionless and without bottlenecks.
+
+Anthony Matejczyk (16:52.424)
+And I think where we've tried to build our platform is we want an infrastructure kind of wealth platform in the core altruist business that is friction and with co-modeling.
+
+Jason Wenk (17:04.642)
+And then we build AI systems that enable the human, the advisor, their staff, you the people that make up a wealth management firm, and free them from the friction and bottlenecks of their daily workload. And these two things are intrinsically linked, but they're separate. And this is, think, one of the big advantages we have. If someone's building strictly an AI product, if they're successful, they're going to create a custodial problem for their advisor customers.
+
+Anthony Matejczyk (17:05.088)
+And then we build AI systems that enable the human advisor, their staff, the people that make up a wealth management firm, and free them from the friction and bottlenecks of their daily workload. And these two things are intrinsically linked, but they're separate. And this is, think, one of the big advantages we have. If someone's building strictly an AI product, if they're successful, they're going to create a custodial problem for their advisor.
+
+Right, right. So a point solution isn't as doesn't give you as a as an advisor as much leverage as more of a vertically integrated solution like like the one Altaris is offering. Correct. Yeah, I think about something like a meeting assistant, as a simple task, but something that's quite useful. The problem it solves is taking meeting notes and then syncing them across your other tools.
+
+Jason Wenk (17:50.936)
+Correct, yeah, mean think about something like a meeting assistant, like as like a simple task, but if something that's quite useful, the problem it solves is taking meeting notes and then syncing them across your other tools. It doesn't help you with like opening a new account or actually helping your clients get better results. I mean, it literally just helps you with your meetings.
+
+Anthony Matejczyk (18:05.213)
+It doesn't help you with opening a new account or actually helping your clients get better results. mean, it literally just helps you with your meetings. And the same could be true of most either agents or again, point solution AI products where they do solve for a pain point, but that pain point is maybe one of dozens of things that you have to do to really build a success. So this can deliver great outcomes for clients.
+
+Jason Wenk (18:14.414)
+And the same could be true of most either like agents or again kind of point solution AI products where they do solve for a pain point but that pain point is maybe one of dozens of things that you have to do to really build a successful business and deliver great outcomes for clients.
+
+Anthony Matejczyk (18:33.45)
+companies that are issuing manifestos about how they see AI as part of their operating model. there's an example that comes to mind is Moderna, the life sciences company, and they've done things like integrate their HR department with their IT department thinking it's all one sort AI enabled thing. And they're building all of their processes with AI in the center.
+
+Do you see that as part of where Altruist is headed? In other words, AI will sort of be the first question we ask is how do we get scale and scope and leverage from AI across the entire vertically integrated platform?
+
+Jason Wenk (19:18.746)
+So I think we certainly are doing that both internally and externally. to like the point of Moderna or others, I guess a simple example would be if I open a new browser tab, it defaults to a product called Glean.
+
+Anthony Matejczyk (19:22.262)
+Okay like the appointment of Moderna or others, like a simple example would be if I open a new browser tab, it defaults to a product called Glean.
+
+Jason Wenk (19:35.118)
+Glean is essentially an AI tool that connects all of an enterprise, like enterprise application. So for a company like Altruist, might mean our Salesforce, our Atlassian accounts for things like Jira and Confluence. It's going to connect to all of our customer support tools. So if we have chats or audit logs of customer interactions, it's our knowledge base. It's our Google Drive with all of our internal docs. It's my calendar.
+
+Anthony Matejczyk (19:35.522)
+Glean is essentially an AI tool that connects all of an enterprise, like enterprise applications. So for a company like Altruist, that might mean our Salesforce, our Atlassian accounts for things like Jira and Confluence. It's going to connect to all of our customer support tools. So if we have chats or audit logs of customer interactions.
+
+It's our knowledge base. It's our Google Drive with all of our internal docs. It's my calendar. It's my email, right? It's everything and so when that tab opens instead of me having to navigate to one of these many different applications So using your example like HR department. Yeah, I was like, hey, what is open enrollment? can just Type in what is open enrollment that it will scan through all of these different tools that we use There's a bunch I left out because there's also HRS systems and payroll systems and counting systems
+
+Jason Wenk (20:05.102)
+my email, right, it's everything. And so when that tab opens, instead of me having to navigate to one of these many different applications, so using your example of like HR department, if I was like, hey, when is open enrollment? I can just type in when is open enrollment and it will scan through all of these different tools that we use. There's a bunch I left out because there's also HRS systems and payroll systems and accounting systems, but it can go find the answer and then give me the answer and then cite it where it comes from if I want to go deeper.
+
+Anthony Matejczyk (20:29.282)
+But it can go find the answer and then just give me the answer and then cite it where it comes from if I want to go deeper. And so this just allows us to internally to operate as a very connected company. And it's not kind of a world where engineers, because they're working mostly inside of, let's say, JIRA or their various terminals they might be using, they operate in this kind of, you know.
+
+Jason Wenk (20:34.222)
+And so this just allows us to internally to operate as a very connected company and it's not kind of a world where you know engineers because they're working mostly inside of let's say JIRA or their you various terminals they might be using they operate in this kind of you know
+
+isolated, you know, kind of a silo and then other teams are in other areas. Basically the permissions we have of the various internal tools dictate our access to all of this information and allows us to really move very, very quickly. And I think the same is true, like when we're thinking about how AI can be used for the advisors and their staff that use our platform every day, we don't want them to have to navigate across 10 different tools. It makes a lot more sense for them to aggregate these things into sort of a single
+
+Anthony Matejczyk (20:51.4)
+isolated, know, kind of a silo and then other teams are in other areas. Basically, permissions we have of the various control tools dictate our access to all this information and allows us to really move very, very quickly.
+
+And I think the same is true when we're thinking about how AI can be used for the advisors and their staff that use our platform every day. We don't want them to have to navigate across 10 different tools. It makes a lot more sense for them to aggregate these things into sort of a singular.
+
+Jason Wenk (21:21.024)
+You know cloud enabled Bedrock instance, that's highly secure for just their firm and now they can move a lot faster their AI can learn from how their firm does things it really becomes an extension of their team And I think America in general is a little bit I don't know if the right word is pessimistic on AI, but I think people are certainly fearful like my gosh
+
+Anthony Matejczyk (21:22.434)
+cloud enabled bedrock instance that's highly secure for just their firm. And now they can move a lot faster, their AI can learn from how their firm does things. It really becomes an expansion of their team. And I think America in general is a little bit...
+
+don't know if the right word is pessimistic on AI, I think people are certainly fearful. Like, oh my gosh, all these jobs are going to be lost. I think...
+
+Jason Wenk (21:49.27)
+all these jobs are going to be lost and I think there's been a bunch of AI companies that are probably saying, no, no, no, that's not the case, that's not the case. I think we have to be a little bit realistic here and people can get a lot more done.
+
+Anthony Matejczyk (21:53.612)
+I think there's been a bunch of AI companies that are probably saying, no, no, no, that's not the case. That's not the case. I think we have to be a little bit realistic here. And people can get a lot more done than they could before. And this is very similar to how the internet was a great enabler allowed for massive productivity gains in America. You go back even further to things like modern manufacturing allowed for massive productivity gains. I think AI is going to be another one of these really big leaps that will move at some order of magnitude in terms of productivity.
+
+Jason Wenk (22:04.792)
+than they could before. And this is very similar to how the internet was a great enabler allowed for massive productivity gains in America. You go back even further to things like modern manufacturing allowed for massive productivity gains. I think AI is going to be another one of these really big leaps that'll move at some order of magnitude in terms of productivity gains, which means that less people will be required to produce a really desirable end outcome. In plain English, that means that there'll be less need for certain jobs.
+
+Anthony Matejczyk (22:23.556)
+which means that less people will be required to produce a really good art and outcome. In plain English, that means that there'll be less need for certain job. And that's just the reality. There's a change that we'll have to figure out in this country, much like we did 20 plus years ago with the internet and 100 years ago with modern manufacturing. These are things that we have to still figure out.
+
+Jason Wenk (22:34.31)
+And that's just the reality. So look, there's a change that we'll have to figure out in this country, much like we did 20 plus years ago with the internet and, you know, 100 years ago with modern manufacturing. Like these are things that we have to still figure out.
+
+Anthony Matejczyk (22:47.82)
+You know, another piece of, now that AI, the hype cycles, you know, maybe, I don't think it certainly hasn't crested, but it's certainly going through maybe a little bit of a dip, and there's sort of a little bit of, call it questioning the dominant paradigm about whether it be large language models. an example that came to mind for me was, read a piece by a gentleman I know who, he's a chemist by trade, but he's also a data scientist.
+
+And he was reflecting on a post on LinkedIn that said that someone had used a closed system LLM model to come up with essentially diagrams of chemical properties and chemical systems. And the problem was it was all wrong. I mean, everything about it was incorrect. And so one of the things I was curious about is as you think about your deployment of AI,
+
+Jason Wenk (23:36.002)
+Thank you.
+
+Anthony Matejczyk (23:43.662)
+I'm curious about your perspective on two things. One is closed versus open models. And then the second one is how much are you deploying, call it retrieval augmented generation versus more broadly scanning what a large model's been trained on. Anything you'd like to share on that as you think through your enterprise architecture there? Yeah, totally. So we're much more on the rag.
+
+Jason Wenk (24:07.65)
+Yeah, totally. So we're much more on the rag side. So effectively the way that Hazel operates is, you know, it has access to a specific set of user data that is entirely isolated from other users and it's also encrypted from our own use. So like even if our team, if someone wanted to say, can tell me what Tony's been doing? I couldn't tell you anything about Tony's data. You know, the only thing that we have any record of are
+
+what the queries are that asked. This just helps us with better creating context around the actual LLMs. do have, Hazel is internet enabled with a whole bunch of kind of context controls to try to make sure that one, can move from model to model. So if it's looking for something with really advanced...
+
+Anthony Matejczyk (24:38.402)
+This helps us with better creating context around the actual LLMs. do have, Hazel is internet enabled with a whole bunch of kind of context controls to try to make sure that one, can move from model to model. So looking for something with really advanced.
+
+Jason Wenk (24:58.762)
+you know, maybe it's mathematics because of the nature of where in the financial services industry and you want to make sure that you have a really advanced reasoning model that's very specifically tuned for mathematics. has enough logic to know that that theory should be presented to this specific external model. And the same is true with like broad internet use. So if someone wants to ask a question around the tax code or...
+
+Anthony Matejczyk (24:59.102)
+you know, maybe it's mathematics because of the nature of where we're financial services industry and you want to make sure that you have a really advanced reasoning model that's very specifically tuned for mathematics. It has enough logic to know that that theory should be presented to this specific external model.
+
+And the same is true with like broad internet use. So if someone wants to ask a question around the tax code or a specific test date law of one of the states in the US, those are things that are not obviously going to be inside of like a rag-picker date. So we have to kind of find this kind of multimodality where
+
+Jason Wenk (25:24.078)
+you know, a specific test state law of one of the states in the US. Those are things that are not obviously going to be inside of like a rag database. So we have to kind of find this like kind of, you know, multimodality where if it's anything that's private and you wouldn't be able to find it on the internet, that's going to be rag based. Only when context is appropriate will we go externally to the broader internet to bring in that specific, I guess,
+
+Anthony Matejczyk (25:40.322)
+If it's anything that's private and you wouldn't be able to it on the internet, that's going to be rag-based. Only when context is appropriate will we go externally to the broader internet to bring in that specific level of reasoning that the Trump is asking for. Yeah, so with the proper controls. Yeah, makes sense, makes sense. Well, that's fascinating. So, Jason, I want to maybe close out with a crystal ball question. So if we think about, say, five years,
+
+Jason Wenk (25:54.176)
+level of reasoning that the prompt is asking for.
+
+Anthony Matejczyk (26:10.276)
+five years, right? If you want to pick a longer time horizon, that's great. But let's say five years. What material changes do you think would exist in the kind of AI enabled advisory ecosystem that are like, oh wow, types of things?
+
+Jason Wenk (26:31.756)
+Yeah, think so. First thing I'll clarify, I guess, just by saying that like, financial advisors are fairly slow moving creatures. Financial services broadly operates that way, if you kind of think about it. Most financial advisors are still using like PDFs to open accounts. They're not even entirely web based, certainly not mobile first.
+
+Anthony Matejczyk (26:32.066)
+Yeah, I think so. First thing I'll clarify, I guess, just missing that like in financial advisors are fairly slow moving creatures. Financial services broadly operates that way. If you kind of think about it, most financial advisors are still using like PDFs to open accounts. You know, they're they're not even entirely web based, certainly not mobile first.
+
+Jason Wenk (26:58.19)
+If you think about most of the rest of society went mobile first with their application used over 10 years ago. Advisors still aren't there, right? So advisors are going to be, inertia is going to make it a lot slower, I think, for AI systems to become like this incredibly, yeah, of like rapid evolution within wealth management. think people will just take a bit more of a wait and see approach.
+
+Anthony Matejczyk (26:58.594)
+You know what most of the rest of society went mobile first with their application use 10 years ago.
+
+the inertia is going to make it a lot slower, I think, for AI systems to become like this incredibly, yeah, kind of, I think that is
+
+like rapid evolution within wealth management. think people will just take a bit more of a wait and see approach and it might take five years before financial advisors are where other industries are today. Now, as far as the capabilities, my best guess is that we will fall a little bit more into like a Moore's law type of case. was certainly crushed the last few years. were...
+
+Jason Wenk (27:27.25)
+And it might take five years before financial advisors are where maybe other industries are today. Now, as far as the capabilities, my best guess is that we will fall a little bit more into like a Moore's law type of pace. It was certainly crushed the last few years. We were accelerating, I think, just because of the combination of you had more compute.
+
+Anthony Matejczyk (27:47.682)
+I think just because of the combination of you had, you know, more compute plus higher latency, you know, massive capex spending, like everything that could kind of compound resulted in a much faster rate of change in the quality of these models. But now that you see kind of the last two or three versions, must record a new version Gemini release that I had tested just a couple of weeks ago, a new version of Cursor release, which is a,
+
+Jason Wenk (27:53.486)
+plus higher latency, massive capex spending, everything that could compound resulted in a much faster rate of change in the quality of these models. But now that you see the last two or three versions, I was recording a new version of Gemini released. I haven't had a chance to test it. Just a couple of weeks ago, a new version of Cursor release, which is a popular coding tool. Cursor switched from
+
+Anthony Matejczyk (28:17.756)
+popular coding tool cursor switch from quad models to an open source model that's kind of the core yeah it's actually an open source model from China that they're using to power quad code now or maybe not quad code but cursor two
+
+Jason Wenk (28:20.59)
+Claude models to an open source model as kind of the core. Yeah, it's actually an open source model from China that they're using to power Claude code now. I'm assuming not Claude code, but cursor two. So I think what we're finding is like the changes feel, they feel very incremental in comparison to what they felt like in early 2025 and in most of 2024, where the pace of quality improvements were just, I mean, incomprehensible.
+
+Anthony Matejczyk (28:34.242)
+So I think what we're fighting is like the changes feel very incremental in what they felt like in early 2025 and in 2024 where the pace of quality improvements were just incomprehensible. I was certainly wrong. I you know, it would take two or three years from now to where we were in.
+
+Jason Wenk (28:49.804)
+I was certainly wrong. thought it would take two or three years from now to get to where we were in 2025. But again, at this point, I do think that we're going to see the rate normalize a bit. But in five years, that still means we'll probably have models that are, I don't know, three to five times more powerful than today. And if we think about what's possible just from a
+
+Anthony Matejczyk (28:58.306)
+But again, at this point, I do think that we're going to see the rate normalize a bit. But in five years, that still means we'll probably have models that are, I don't know, three to five times more powerful than today. And if we think about what's possible just from a knowledge perspective, like how close we'd be to super intelligence, we're talking about like, I don't know.
+
+Jason Wenk (29:17.166)
+knowledge perspective, like how close might we be to super intelligence? I we're talking about like, you know, I don't know, many, many gigabytes of like, of like relative brain power. And so this is something like to the order of, I don't know, two, 3000 times smarter than the collective intelligence of all humans. mean, it's, it's certainly there's that will be there now.
+
+Anthony Matejczyk (29:24.258)
+many, many gigabytes of like relative brain power. And so this is something like to the order of, I don't know, 2,000, 3,000 times smarter than collective intelligence of all humans. So certainly that will be there now.
+
+Jason Wenk (29:41.336)
+Can you get the AI models to stop just making things up? Because unfortunately, a big part of what they do is they're designed to forecast the next word or the next number or the next sequence. Yeah, that problem will list. It's OK for creative writing, not so good for disease prognosis or diagnosis or financial calculations. These things require a certain level of efficacy that
+
+Anthony Matejczyk (29:41.762)
+you could get the AI models to stop just making things up because unfortunately a big part of what they do is they're designed to forecast the next four or the next number. Probabilistically, right. Yeah, yeah. Yeah, that probabilistic is.
+
+Okay, for creative writing, not so good for disease, know, diagnosis or diagnosis or financial calculations, these things require a certain level of efficacy that probably to the order of like six or seven nines efficacy, know, it's not like 99 % is not good enough. You need a few more nines after that. But I do think we have an incredibly powerful.
+
+Jason Wenk (30:11.214)
+you know, probably to the order of like six or seven nines efficacy, you know, it's not, like 99 % is not good enough, you know, it's a, you need a few more nines after that, but, so, so, so I, but I do think like, look, we're to have like incredibly powerful systems, the application layers where things are going to get much better, meaning so products like Hazel, for example, will probably five years from now, they'll be an agent for every single workflow that an advisor might do. They'll have five years of learning.
+
+Anthony Matejczyk (30:27.84)
+the application layers where things are going to get much better. Meaning so products like Bazel for example will probably five years from now, they'll be an agent for every single workflow that an advisor might do. They'll have five years of learning, which means that today the learning is highly variable based on the user, meaning like not all users have good notes in their CRM, not all users have, you know.
+
+Jason Wenk (30:41.678)
+which means that today the learning is highly variable based on the user, meaning like not all users have good notes in their CRM, not all users have, you know, kind of maybe they've switched emails three times in the last, you know, 10 years, so they don't even have all of their old email records. They maybe have yet to scan in all of their physical documents, so it's missing a lot of kind of the, you know, paper trail.
+
+Anthony Matejczyk (30:56.246)
+Maybe they switched emails three times in the last 10 years, so they don't even have all of their old email records. They maybe have yet to scan in all of their physical documents, so it's missing a lot of the paper trail. Five years from now, people will have five good years of really clean data. And this is going to allow these data systems to improve.
+
+Jason Wenk (31:10.382)
+Five years from now, people will have five good years of really clean data. And this is going to allow these access to replicate the human work quite well. So I do think there's going to be a world, I've said this many times to the advisory committee that we serve, that I could imagine in five years, maybe even sooner, you'll have single person firms. So a firm that has one just financial advisor owner. And they...
+
+Anthony Matejczyk (31:19.522)
+replicate the human work quite well. So I do think there's going to be a world, I've said this many times to the advisor committee that we serve that I imagine in five years, maybe even sooner, you'll have a single person firms. one just advisor owner, and they
+
+Jason Wenk (31:40.142)
+they might be able to manage a billion dollars or more for their clients. It something that today maybe would take 10 or 12 employees or 20 employees. Like one person could just do that. And the clients would probably not know the difference. Like they would feel like hyperactive response, incredibly accurate, very comprehensive work, affordable prices, which allow people's money to compound faster.
+
+Anthony Matejczyk (31:41.366)
+you know, they might be able to manage a billion dollars or more for their clients. So something that today maybe would take 10 or 12 employees or 20 employees. Like one person could just do that. And the clients would probably not know the difference. They would feel like hyperactive response, incredibly accurate, very comprehensive work, affordable prices.
+
+Yeah.
+
+Jason Wenk (32:08.077)
+the outcomes will be more tax efficient. I they'll just be, I think, better in every possible way than what they are today. And I think that's great. That's great for our society. Now, the challenge, of course, is those firms that would have operated with 20 employees, what are those other 19 people doing now? And that's what I think the next five years, again, all the positives of what AI can do has yet to kind of solve for. Does that mean that there might be five times as many firms?
+
+Anthony Matejczyk (32:34.626)
+You know, there might be five times as many firms. Yeah. Which would be a bad thing. know, one of the things that we have in this country right now is there's somewhere in the neighborhood of 30 million people who would like to have a financial advisor, but they can't. They either don't have enough money or they don't know where to begin or they feel geographically isolated from localized help. So.
+
+Jason Wenk (32:37.262)
+Which would be a bad thing. know, one of the things that we have in this country right now is there's somewhere in the neighborhood of 30 million people who would like to have a financial advisor, but they can't. They either don't have enough money or they don't know where to begin or they feel geographically isolated from localized help. So, yeah, if there was three or 400,000 financial advisors, if there was one and a half million of them, I would imagine that all of a sudden there'd be no excuses for bad advice. There'd be no reason you couldn't get to
+
+Anthony Matejczyk (32:55.49)
+Yeah, if there was 300,000 400,000 physical advisors, if there was one and a half million of them, I would imagine that all of a sudden there'd be no excuses for bad advice. There'd be no reason you couldn't get access to advice. And the overall cost would go down, which means everyone's wealth would grow faster. Yeah. You know, I think about that kind of the regis, the, call it.
+
+Jason Wenk (33:07.19)
+access to advice, and the overall cost would go down some, means everyone's wealth would grow faster.
+
+Anthony Matejczyk (33:21.128)
+role profile of the individual investment advisor, independent investment advisor, do you think that because of the transformation that you mentioned of 3X capabilities of the models, do you think the kind of median investment advisor will look different from the one that's today? In other words, will that person be more of someone who embraces AI versus someone, like you said, who's far more comfortable,
+
+being paper based or being, you know, more deliberate in their thinking. Or do you think it's just going to be the same group of people as the tide will lift all boats? So I think the tide will lift all boats some, there will be some boats that will be much better than others. those will be the ones that really embrace like we work with a handful of firms. There's one in particular that was just started in the last year.
+
+Jason Wenk (34:01.006)
+So I think the tide will lift all boats some, but there will be some boats that will be much better than other boats. And those will be the ones that really embrace, like we work with a handful of firms. There's one in particular that was just started in the last year. And the founder and CEO is a computer scientist with a master's in computer science, one of the best computer science schools in the country, worked at one of the most successful fintech companies in America.
+
+Anthony Matejczyk (34:15.95)
+And the founder and CEO is a computer scientist with a master's in computer science. of the best computer science schools in the country. Worked at one of the most successful fintech companies in America.
+
+Jason Wenk (34:30.9)
+and decided that, it'd be a great time to build a modern wealth management firm and build the entire thing essentially AI native. every kind of like, they started by building like an AI operating system and then effectively partnered with Altruist. And anything we don't do, they're building as like an AI, you know, kind of first tool built directly into their core firm operating system.
+
+Anthony Matejczyk (34:31.202)
+and decided that hey, it'd be a great time to build a modern wealth management firm and build the entire thing, essentially AI native. So every kind of like, they started building like an AI operating system and then effectively partnered with Altruist and anything we don't do, they're building as like an AI, you know, kind of first tool built directly into their core firm operating system. And so every single thing that they do, including the things that Altruist doesn't do, we don't provide financial planning tools.
+
+Jason Wenk (34:54.762)
+And so every single thing that they do, including the things that Altruist doesn't do, we don't provide financial planning tools. not doing, you know, we're not like doing investment proposals. Like there's a lot of work advisors still do, but this firm's building all of those tools and building them AI-fresh with this really, really talented team of like really high caliber people. And so you think like a firm like that in five years, it'll be very hard for a firm that's just sort of saying, well, let me just...
+
+Anthony Matejczyk (35:01.156)
+doing, you know, we're not like doing investment proposals, like there's a lot of work advisors still do. But this firm's building all of those tools and building them AI first with this really, really talented team of really high caliber people. And so you think like a firm like that in five years, it'll be very hard for a firm that's just sort of saying, well, let me just, let me just buy a couple off the shelf tools. I'll mostly do things the same way I am now, but I'll try to go along the line a little bit.
+
+Jason Wenk (35:21.25)
+Let me just buy a couple off the shelf tools. I'll mostly do things the same way I am now, but I'll kind of go along with the ride a little bit. They'll get incrementally better. And then firms like this, kind of NUCO, which is still operating in stealth, they will just be obviously and objectively better in every way from a consumer's perspective. And it makes me wonder, like, you know, it's just, be a matter of, will consumers be ready to kind of abandon the old way?
+
+Anthony Matejczyk (35:29.218)
+will get incrementally better and then firms like this kind of new co-op still operating itself they will just be obviously and objectively better like a step change better yeah and it makes me wonder like you know it's just will be a matter of consumers be ready to kind of abandon the old way yeah because some people are still very relationship-driven even if they're there's kind of behind the curve I like and trust the person
+
+Jason Wenk (35:49.454)
+Because some people are still very relationship driven. And even if they're kind of behind the curve, I like and trust the person. I'm okay with that. So these things could take a generation to change. My oldest of my three kids is 25. And I can say with a pretty high degree of confidence, like that 25 year old is probably going to only work with like the most modern technologies and tools and services that exist. I don't see them walking into like a
+
+Anthony Matejczyk (35:57.671)
+with that right these things could a generation changer my oldest
+
+My three kids is 25. And I can say with a pretty high degree of confidence, like that 25 year old is probably going to only work with like the most modern technologies and tools and services that exist. don't see them walking into like, you know, a bank branch sitting down with complete face to face and filling out paperwork. Like they're going to expect to be mobile first, AI first, probably.
+
+Jason Wenk (36:17.368)
+you know, a bank branch sitting down with somebody face to face and filling out paperwork. Like, they're going to expect to be mobile first, AI first, probably like a very different even type of relationship. He happens to be a computer scientist, you know, graduate as well, relatively tech forward. So society just in general over the next decade, two, three, four, is going to change a lot, but you know, in the five year time horizon,
+
+Anthony Matejczyk (36:29.378)
+like a very different even type of relationship. He happens to be computer science graduate also relatively tech forward. Society just in general with expected two, three, four is going to change a lot but in five year time horizon most things won't change. Yeah, no that's very true and I think the key there to your point is irrespective of that.
+
+Jason Wenk (36:46.862)
+Most things won't change.
+
+Anthony Matejczyk (36:54.934)
+technology-driven performance, right, investment performance, efficiency, you things that you and I have talked about in the past. There is still going to be that element of you gotta have people who know how to talk to other people, you know, and how to do the things you describe in your opening, that vignette you shared about that very real, you know, personal situation that, you know, those capabilities have to continue to exist in that role.
+
+Jason Wenk (37:07.843)
+Yeah.
+
+Anthony Matejczyk (37:20.93)
+because without it, like you said, what's the difference between that and something that's, you know, disconnected from humanity. So this is Jason, this has been a fascinating conversation. I learned a lot and I love diving deep into this. And I also love what you're doing with Altrest. So I want to congratulate you on your success. And thank you for your time today and for your insights. My pleasure. I really appreciate that for to come on and have this conversation with you.
+
+Jason Wenk (37:38.434)
+Thank you.
+
+Jason Wenk (37:43.854)
+That's been my pleasure. I really appreciate Dapper to come on and have this conversation with you. Thank you.
+
+Anthony Matejczyk (37:48.748)
+Great, thanks Jason, have a great rest of day. Thank you. Bye.
+
+Jason Wenk (37:51.426)
+Love you too.
+

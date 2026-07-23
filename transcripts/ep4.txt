@@ -1,0 +1,356 @@
+Anthony Matejczyk (00:01.518)
+Hello and welcome to Irreplaceable, the podcast where we talk about the role of human traits in the age of AI for organizations to win. So today's topic is about the identification, the acquisition, and the placement of talent in the age of AI. So for today, I have an expert on this topic, Gary Dillon from Dillon Engineering Services. Gary, could you please introduce yourself?
+
+Gary Dillon (00:29.116)
+Thanks, Anthony. And firstly, thank you for inviting me on your podcast. I'm happy to be on and to share some of the knowledge that I have. Look, my background is I own a company called Dillon Engineering Services based in Ireland. I also own a company called Talent AI. We are in the recruitment and contracting space within the pharmaceutical sector and data center sector in Ireland. look, we find talent for startups all the way through to
+
+global multinational pharmaceutical and data center service providers in Ireland, in Europe. I suppose my background is in engineering, quality engineering regulations in the pharmaceutical sector. Spent close to three years in the US working at VP and I suppose CEO level with some major pharmaceutical companies in the US when they were...
+
+under pressure from the FDA under consent decree or warning letters to do with quality issues or regulation violations. So a huge knowledge, I suppose gained when I spent my time in the U.S. From there, I learned how teams and recruiting was done on a corporate level. I brought that back to Ireland and yeah, we are what six years old, team of nine. And yeah, we...
+
+We are transitioning and learning every day as new tools come on board.
+
+Anthony Matejczyk (01:58.946)
+Yeah, it's a great story. you know, I think about our conversation earlier about your adoption of AI capabilities in your process to get the right talent at the right time, you know, with the right set of skills. And could you talk a little bit about how you're leveraging AI to do essentially what you do to service your clients?
+
+Gary Dillon (02:26.684)
+Sure, absolutely. Recruitment, when you think about it break it down, is our talent acquisition. Companies wanting to find the best talent for their company. Typically that is put the flag up, stick a job on a job board somewhere, or look in a database, use keyword search. Hopefully you identify someone that's suitable. If it's a job search, someone applies and you're crossing your fingers and you're hoping.
+
+a search in your database, you are hoping that that candidate is in there. You know, if it's limited to 10,000, you've got a one in 10,000 chance. If it's 100,000, you've got a better chance. you know, it's the historical way of word searching. You would identify some lists of candidates and then you hope after you reach out to them that they are the right fit. I think
+
+You know, the introduction and the growth of AI and the different AI models that are coming out lately, even for me, you know, we set up 2019. I think in the last probably 18 months, but definitely in the last six months, and this is how fast AI is, is happening. I think it is gone from a, which I thought was a, I was an early adopter 12 months ago. I think if I don't stay on top of it, we're all going to get left behind. It is.
+
+growing at an incredible rate. see even the users on just a typical chat GBT subscription. It's gone from that 200 million 12 months ago to I think I looked at it not long ago, couple of weeks ago, I think it was 950 million. It has gone north straight away. It isn't that steady growth. The early adopters definitely are on board, but everyone is looking around. The buzzword is AI.
+
+I suppose from a software point of view, what has it done for us? It's something like, when you think about Excel, simple word, or Microsoft Excel, you needed to know the formulas, you needed to know how to put the brackets in, you needed to know how to do the search and the Boolean search and getting into databases. You needed to know the formula. With AI, you don't. Large language model, you just type in what you want.
+
+Gary Dillon (04:46.844)
+plain text and you know, that is a game changer. know, I come from luckily from an engineering background, from a pharmaceutical background, I understand the keywords that they're looking for, but anyone now can do it because you ask AI, hey, what are the keywords? It gives it to you. How do I put the formula together? gives it to you. So, you know, everyone is becoming an expert right now. And, you know, we're a company of 10 people, you know, competing with
+
+know, Main Street companies with 250 employees and six continents, you know, and 15 cities. And, you know, we can do the same work. So yeah, it's incredible what's happening, you know.
+
+Anthony Matejczyk (05:21.762)
+Yeah.
+
+Anthony Matejczyk (05:25.41)
+Yes. Yes.
+
+Anthony Matejczyk (05:29.82)
+It really is. I think about some of the things I read about.
+
+Six person boost companies that are bootstrapping a SAS organization. They're saying we are going to this is our headcount ceiling and we're going to be leveraging tools, you know, AI, generative AI, you know, agentic AI, because we believe we do not need more heads than that. And I'm not suggesting you're going to cap yourself at 10. But the fact that you've grown like you have leveraging those tools, does that does that feel about right that you're getting that much leverage from AI?
+
+Gary Dillon (06:01.912)
+It does, it does. know, to your point there about size of companies against output, you know, I think that's that's that's a massive thing. know, what are the people doing versus what are the software doing? You know, I spent what two weeks ago I was in London. I was fortunate to be in the same room as Daniel Priestley. And his big thing is around the key person of influence, you know, you know, the knowledge you have, you need the knowledge. And if you have the knowledge, you need to be able to share it.
+
+Anthony Matejczyk (06:07.755)
+Hmm.
+
+Gary Dillon (06:31.494)
+Be the important one in the room where people are looking for you. He talks about building teams and getting to that 11, 12 people. But then, and he's built several different companies based on software and different areas around marketing. But you get to 12, everyone's an individual contributor, they're doing work. But at that stage, then you need management. You need a layer of management. You need someone managing the metrics, managing.
+
+you know, managing the team, managing the output. So his thing of, you know, when you get to 12 or 13, you need to make a decision. Is it a lifestyle business or are you going enterprise? And his number is 12 and the next number is 24. You you, you build in your management team, but also more employees to be managed. So it's a huge, a huge change in terms of typically we would have needed people to, you know, do the searches, analyze the data.
+
+speak to the candidates, but now at 12 and using AI, number 13, 14, 15, 16, and 17 are basically the AI agents that are doing the work. And the value then has been added by the recruiter and just building the relationships. that's something AI can't do. And forever will it be the same. There's nuances around doing searches and giving, asking.
+
+I suppose, AI and the model for feedback and how you want it. And that's a skill in itself. I talked to you prior to this, the human in the loop. And we will touch on that. But that will never, never, never leave. And look, thankfully it won't, because where are we going to be if AI is actually driving the bus?
+
+Anthony Matejczyk (08:05.176)
+Yes.
+
+Anthony Matejczyk (08:23.63)
+You know, I think about your offering to your clients. And to your point, I imagine that there are aspects of the analytics upfront that's sourcing candidates passively, et cetera. But there comes a point at which humans have to be in the process. I'm wondering if you could talk about what are some of the human traits that hiring managers needs to
+
+need to demonstrate to essentially convince candidates to come on board under your umbrella.
+
+Gary Dillon (08:59.802)
+Yeah, look, AI will, know, and AI agents will, you know, find the candidates or, you know, narrow the candidates down to the top one, 3%, you know, they'll schedule the interviews, they'll ask the initial questions, they'll set up the, the pre-interviews or the pre-screens, they'll schedule the follow-ups, they will rank the candidates, it'll do all that. But, you know, the human, the human part is the key part. They have to interpret the nuances, you know, the culture fit, the leadership qualities.
+
+the matching, the IQ of the candidate, the personability of the candidate. And it comes back to then the recruiter or the company or myself as the conduit that, hey, I know what the hiring manager likes. I know what they don't like, which is even more important. I know the way they speak. I know where they come from. I know the circles they hang out in. That can't be, and that isn't there for AI yet. AI cannot.
+
+get to that level. But a huge thing and it's a tagline of our company, we're trusted partners. Humans build trust. We don't buy from AI bots. I'm not going to remember an AI bot if I hop on a website or apply for a job and I answer 20 questions or I do a loom video and I give my feedback or I answer the questions the bot has asked through AI. I don't remember that, but I definitely remember a person I spoke to.
+
+and the way they spoke to me and the, maybe the, maybe the, the confidence they gave me to apply for a role and maybe the, Hey, stay in touch. And you know, this isn't maybe the role for you and giving it candidly, you know, that can't be done by AI. That's the human in the middle. But you know, the big one that I see is, you know, you know, we have all these AI models, you know, that are sucking millions and millions of data points, but we still have to challenge the model. The model is not perfect. And
+
+Anthony Matejczyk (10:27.874)
+Yes.
+
+Anthony Matejczyk (10:52.61)
+Yes. Yeah.
+
+Gary Dillon (10:56.858)
+You know, to go off on a whim and this is the whole thing, know, AI is incredible and what it can do, but we still are challenging the model every day. You know, we audit the search, we audit the prompt, we audit the outcome, you know, and the way it's presented to you, know, just because it's bold, underlined, italic, sitting in a lovely column, you know, with a five star on it doesn't mean it's the right candidate, you know, and I think them three things, you know, the nuance around the role and humans.
+
+Anthony Matejczyk (11:10.883)
+Yes.
+
+Gary Dillon (11:26.032)
+Humans are complicated people, are complicated to deal with. The trust that can only happen from human to human, and challenging the model. There are three areas where a human being will always be in the center, always.
+
+Anthony Matejczyk (11:35.853)
+Yes.
+
+Anthony Matejczyk (11:43.854)
+It's a great point. I think about some of the elements of AI that are being wrestled with, you know, with the AI active EU and, you US is just coming to terms with some of the ethical considerations and, you know, how are you thinking about things like explainability? You how did you get to this candidate? know, auditability, taking out bias, things like that.
+
+Gary Dillon (12:09.7)
+Yeah, it's, you know, it's it's nearly the the smoke and murder part of what we're doing at the moment. No one really wants to talk about it because, you know, my team are delivering names and people that are interested and on paper tick the box. And yeah, where are we? You know, are we discarding huge volumes of people based on, you know, put it like this?
+
+Anthony Matejczyk (12:16.126)
+Yes, yes, yes.
+
+Gary Dillon (12:39.196)
+black or white numbers on a sheet. And that's what's happening. you know, is it, is it correct? you know what, it's a delicate subject. You know, it's like the whole GDPR, you know, while back when that was introduced, you know, how did you get my details? How did, where did I come from? But I feel that, you know, the accessibility of data is phenomenal. You know,
+
+We use some software in our company here that goes to 22 different data points or data spaces, I suppose we can call it, in the cloud. And we can pull names and lists of the best engineers or scientists out there, but it'll enrich that data. And this is it. It's enriching the data with personal email addresses, contact details that are out there in some shape or form and enriching the names and
+
+titles and is it correct? You know, I suppose it comes from the point I always think my angle on this is if someone calls me up or sends me an email, am I interested in getting my hedges cut? Somewhere they have seen that I've been Googling or I've messaged or I've looked for a hedge trimmer or I've, you know, called the local gardener for something and I feel like, look, I feel like
+
+tags are out there and stuff. I say to myself, okay, well, obviously someone is tracking me or I'm out there somewhere. They got my details, but am I happy that they contact me? I'm not bothered. Put it that way. And it's the same thing. It's like anything, you know, and I see Daniel Preecey talking about it. It's like 11 touch points and then you're noticed. You know, I send an email to someone or I send a message, hey, are interested in a role? Where'd you get my details? No one really sees that message until it's the eighth or tenth time and it's the right time.
+
+You know, if I see I don't see ads about, you know, new cars because I'm not in the market today for a new car, you know, but I'm certainly going to come across it if someone's pinging me the same message about a new car at a time where I'm thinking about new cars and I'm doing nothing but searching online for new cars. So I think it's a time. In your life, when you start to notice these things more and does it
+
+Gary Dillon (15:04.486)
+great on you, possibly. But to be fair, to be fair, you know, I've been doing this now on my own in my own company for the last six years. I honestly never had one person ask me, where did you get my details? You know, because the people that are coming back to me are the ones that are actually going, well, tell me more or what's that about? Or, you know, what's the salary or can I do a four day week? Could I do remote? You know, they just want information from you. You know, like all I'm trying to do is
+
+Anthony Matejczyk (15:06.062)
+Yeah.
+
+Gary Dillon (15:34.876)
+progress people into new roles. The people that, know, for me personally anyway, and I can only talk about what we're doing. I rarely find people, actually, I rarely find people at all in general that if you give them some information, the first thing they say is, did you get my details? You know, if, you know, it isn't there.
+
+Anthony Matejczyk (15:59.852)
+Yeah, you know, it's interesting because what I'm hearing a theme of is the artificial intelligence capabilities that you're leveraging are perhaps providing more transparency, know, more transparency to you as someone who's working with clients to provide a profile of someone that's enriched with enough information to be able to say, hey, this is someone you should talk with.
+
+Now, you're going to need to speak with them and you're going to need to show up in a certain way that makes that candidate interested in you. And by the same token...
+
+You know, you probably need to be able to be transparent with your with your prospects, with your candidates about sort of where this is going. Right. And, know, in the US, for example, there's a move, you know, in LinkedIn is if you go on a LinkedIn job search, you know, job roles are and actually this is mandated by certain states. You have to tell you have to give the salary range. Right. So are you finding that the candidates are demanding more transparency from you given that you can see more about them?
+
+Gary Dillon (17:02.588)
+That's actually a great point. think AI identifies candidates as potentials. think screening identifies a candidate as that candidate that's suitable. That's the difference. We can get to a point where shooting in the dark, if I suppose we didn't have AI in terms of is it the right candidate or not, but again, the whole thing of trust.
+
+Like it's a two. I don't call them interviews anymore. I call them two way conversations. Hey, listen, I came across your profile. I think you're great for this role. I know the hiring manager. I know he's going to like you. Would you like to have a conversation to learn more about the role? Of course, I'd love to have a conversation to learn more about the role. It's a role I would like to be in. Great. Can you speak on Friday? Absolutely. Do you have any ballpark idea what the salary may be? Do you know any ballpark idea of like?
+
+you know, is there an option for remote working maybe two to three days a week, you know, after I get my feet under the table? Absolutely. I see it in the past. Absolutely. But it comes back to trust and how two people can interact together. That's it in a nutshell, really. You know, it's not complicated what we do, but you know, it's, you know, we cannot throw, as we'd say, muck at the wall and hope something sticks. You know, I am like what I would say is anyone that I'm sending to a client
+
+or any one of my team are sending to a client, we have screened the candidate. Okay, yeah, how do we get to the point where we're screening? That's the AI side of things, but we still have to talk to them. We still have to confirm that salaries and rates are working, that education is right, that years of experience is right, there isn't any overlaps. And it comes down to the, does it make sense? And the huge question of why? Why? know, the first question the hiring manager asks,
+
+Anytime I would hire anytime hire someone. Why? Why? Why do you want to work with us? You know, you're not if you're whether you're relocating time in life, career progression, the company you're working in, it has stalled and you know, there's no more opportunities for development, whatever that may be. There's the why and AI unfortunately doesn't add the why yet.
+
+Anthony Matejczyk (19:02.914)
+Yes.
+
+Anthony Matejczyk (19:19.47)
+Yeah.
+
+Gary Dillon (19:22.672)
+You know, because it can only work the answer out from what it's given and you're not ever going to give that only on a call to a hiring manager because it's an emotional thing. Why? You know?
+
+Anthony Matejczyk (19:32.428)
+Yeah, yeah, and it certainly and I think that what you're also talking about is judgment, you know that from the from your perspective as a as a steward of your clients and your candidates and the hiring manager that judgment of is this answer feeling authentic to me in a way that I feel comfortable that person's ready to come and add the value I need them to value at the right point in time and At this point it seems that even with sentiment analysis and things
+
+AI is not in a place to do that and where people have to sort of intervene and make those judgments. Do you ever think there's a time when end to end your process could be handled by an agentic AI?
+
+Gary Dillon (20:20.252)
+Yeah, I don't, to be honest. You know, I honestly don't. And comes back to your point there. You know, I don't know who said it before, know, the seven whys. You know, I don't know what that model is, but I've seen it in person two weeks ago. We got to number four. It's so emotional. And even right now, you know, like, why am I doing what I'm doing? You know, if I broke it down to, you know, why I'm doing it, to make money, to keep the company going. But really, is it the families, the kids, where do want to go on holidays and...
+
+Anthony Matejczyk (20:22.721)
+Okay.
+
+Anthony Matejczyk (20:34.626)
+Yeah. Yeah. Yeah.
+
+Gary Dillon (20:48.132)
+college and you when you break it down and you know I'm just throwing things out here now but if you if we did a separate conversation on that you know in 7 wise you know I'd be in probably in floods here and that's the same at a different level though at an interview you know the hiring manager wants to know hey he wants to look straight at him and that's why a lot of interviews are done face to face because the way people shape and move as you know like that's not going to be measured by AI video call creator it'll take some emotional views of you and stuff but not
+
+Anthony Matejczyk (20:53.452)
+Yeah. Yeah.
+
+Anthony Matejczyk (21:07.907)
+Yes.
+
+Gary Dillon (21:17.806)
+like a face-to-face conversation of why do you want the job? Looking straight into someone's eyes and feeling what that person wants to achieve or where they want to go in life. AI will never, ever catch that. It'll try and there'll be different people. But it's like anything with AI. The companies that are probably going to succeed and deliver with AI probably aren't even created yet. This is how quick AI is moving.
+
+OK, there'll be some emotional intelligence software that'll say it'll do this and that and the other. But I personally don't think and I hope it actually doesn't get to the point where AI has the ability to read people emotions because then like, well, know, it's reading our minds in at that stage.
+
+Anthony Matejczyk (22:04.462)
+That's right, truly. And I think about, you know, more broadly, I think I saw in one of your posts that, you know, Ireland is at full employment. Is that a fair statement?
+
+Gary Dillon (22:20.442)
+I would say Ireland's full employment for people who want to work, that's probably two different things. But also Ireland has a struggling ability now in terms of attracting people from outside of Ireland, from Europe, the US, talented people for roles that are open, down to housing and some other different things that are just really constraining our growth at this stage.
+
+Anthony Matejczyk (22:25.174)
+Well said. Right.
+
+Anthony Matejczyk (22:44.482)
+Yes.
+
+Gary Dillon (22:49.916)
+AI is great and software is great for people working remote and stuff, we still need to, like we're all humans. We want to be high-fiving and hugging people and helping people and you know, everyone floating, you know, what is it? you know, the tide raises all boats, you know, and that's the important bit, you know, like we're not all in people at certain stages of life are in for, for money or fame or
+
+Anthony Matejczyk (23:00.45)
+Well said.
+
+Anthony Matejczyk (23:07.5)
+Yes.
+
+Gary Dillon (23:16.004)
+on the front page and stuff, that's great, but really we're in it for family happiness, quiet times, just to look over and smile. Everyone's comfortable and safe. And I think, you know, AI will assist us, but it won't be able to do it for us.
+
+Anthony Matejczyk (23:30.658)
+Yeah, it's a, because I was just thinking about, you know, in the US it's very similar, you know, it's a labor market I think everyone's trying to figure out, but if you look at the numbers from a pure, you know, employment rate, mean, one, I'd argue we're at full employment. The reason I mention this is, you know, there is still a war for talent.
+
+in the, particularly in the US context. that may be very well the case in where you play in pharmaceutical and engineering. And I think about advice you might give to organizations where they have internal recruitment or talent acquisition shops or whether they leverage high powered partners like Dillon Engineering Services. Advice you would give them about how to think about leveraging AI and balancing
+
+that with the human element and keeping that balance correct. Because there are plenty of vendors, I'll say, are out there that say, I can give you a turnkey solution that will do all this for you. Plenty in the US or some that live that are actually near me in Philadelphia. So love to get your thoughts on that.
+
+Gary Dillon (24:41.434)
+Yeah, think, look, you can't help anyone unless they know you're out there and can help them. So AI in that way, there's a lot of automation tools and it's not just AI. There's a lot of automation tools that just get outreached. So if you have a baseline or a data set of people you want to outreach to and look, AI is great for putting them huge volumes of data together, cutting it up and putting it into a pipeline. That's not AI even, it's just straightforward marketing tools.
+
+And then you just drive the funnel and you put a lot of names in at the top and you drive it through and you're outreaching with information that you think is relevant for them, that they will be interested in and will not waste their time. People will come back generally to see if there's more information that they want from you or they trust you. But it's about then talking and engaging with the people that are saying, hey, I'm interested. I want to learn more.
+
+And it's the building the trust part. you know, big companies that, know, we, I work with, you know, on one side, Gillan Engineering Services will go find the candidate. We have a good database. We've worked with a lot of people already. Hey, this person is perfect. They have a track record. I trust them. I know where they live. I know what they're, where they are in their career. They're perfect. And they go, you won't have any problems. And I love that part because Gary, believe you look, I'll have a five minute call with him.
+
+Yeah, he's exactly what I want, and he goes. But on the other side of our system then, Talent AI, all I'm saying to them is, here's a process of how I can get a big chunk of candidates to know your company, and here's the 15 or 20 that are interested, but you've got to go and talk to them. I can only tell them so much. They need to know who you are. They need to know who the managing director is and...
+
+the pressures you're under and, you only work four days a week? That's great. You need to tell them this and you need to look at them and tell them that, hey, if you come in here at this role within 18 months, I want to get you to this role. I want you to be satisfied and happy and growing in your career. So, it's two different things. Providing solutions is the right person because of all that conversational and talk that has been done is one side, but on the other side, AI and software.
+
+Gary Dillon (27:05.284)
+You can get candidates to a point where they're teed up, but they still have to be spoken with and engaged with by humans because I'm not going to work for a bot or an AI agent or co-pilot or anything telling me Monday to Friday what to do. But I definitely will work for someone who's saying, Hey, look, I understand you're five years into your career. You know, in the next five years, I want you to be the VP of operations for my company. How am I going to get you there? And that's.
+
+And then people's eyes open up, wow, if I work hard, if I deliver this, if I can get trained in this, if I understand this, if I can learn these new clients, this new process, new software, whatever it is, and then all of a sudden they're working towards something. We all want to work towards something. We all have a goal at the end of the day where we want to get to, whether we write it down or we don't, we all have it subconsciously our mind.
+
+Anthony Matejczyk (27:59.448)
+You know, I'm just thinking about what you just described as a, like you said, the amount of information and signaling between candidates and hiring managers. It's a significant amount of information that's exchanged in a human way. you know, I'm kind of curious to get your thoughts about, as you look forward to the next three, five years, are you optimistic about how
+
+AI is transforming the recruiting space. Are there some watch outs that you'd want to leave us with?
+
+Gary Dillon (28:40.142)
+Yeah, think, look, I would say I'm cautiously optimistic. know, like AI is a force multiplier. We can do so much more than we can do. You know, I see, you know, like I see small tools like I'll give you an example, like Airtable, you know, something I didn't know about six months ago. Like Excel to me, while I'm using it, I would say it's it's if I was 15, 20 years younger, I would never be opening Excel and have to know
+
+Anthony Matejczyk (28:44.366)
+Okay. Yeah.
+
+I love that.
+
+Gary Dillon (29:09.67)
+bracket bracket plus minus, you know, whatever the formula is. I don't even know any formulas, but what I'm saying is like with Airtable, create a dashboard for me for my data set. And I want A, C, and D, a couple of pie charts, a couple of graphs, and a table. I want it to be in blue and I want my logo in the corner. That would be something that would probably cost $2,000.
+
+18 months ago and would take two weeks to be delivered into your thing and another week of training. Now we can create it in 20 minutes and it will just go and create a dashboard for you. It'll pull your data. You'll use Zapier and some integrations to pull all your data across and there it is a dashboard in front of you in 20 minutes. Then, you know, based on that, you can just reiterate and change it. you know, it's incredible what's happening, but going back to, you know,
+
+Anthony Matejczyk (29:43.47)
+Yes.
+
+Gary Dillon (30:02.246)
+Am I optimistic? I'm costly optimistic. You know, it'll do a lot of stuff, but the human governance and the ethics around it. You know, I have to take it myself as in like, I will be an ethical person. I want to do the right thing. I don't want to. I think a lot about karma and you know, what can happen if people cut corners and chase the transactional wins that you can get very easily. I think it comes full circle and you turn into the spoof that you don't want to be.
+
+Anthony Matejczyk (30:10.594)
+Yes.
+
+Gary Dillon (30:31.91)
+You know, it comes down to ethics and doing the right thing. you know, the human governance part of the ethics part of AI and, know, the corners we can cut and are we actually causing harm? That's something that needs to be nearly documented. You nearly need to say, this is the way we want to use AI for. We want to use it the right way. You know, if we use it the wrong way, in the long run, we're going to have bad data, bad prompts.
+
+bad, a bad outcome, I would think. So that's what costly optimistic, you know, it's incredible what, you know, what every everything new, you know, there is a, there's a blind spot that we need to be careful about.
+
+Anthony Matejczyk (31:07.596)
+Yeah.
+
+Anthony Matejczyk (31:15.854)
+I agree completely. And it's almost as if we're playing, we're trying to catch up to an accelerating high powered vehicle, you know, with a bicycle, right? Now we're making strides, you know, the AI act and the US is coming out with, call it more of a laissez faire approach. But to your point, mean, we are in need of some very clear guardrails of some sort.
+
+What I sent from you is within your profession, you're seeing that as a practical matter because it's a reputational matter, right? So if you get it right, your business is going to continue to flourish. But if you get it wrong, it probably doesn't take too many of those to create existential risk. Is that fair?
+
+Gary Dillon (32:04.292)
+Yeah, I would agree. know, look, do the right thing. Be honest. Build relationships. Build trust. Like I put that tag on my company when we started because honestly, I think that's the most important thing. Build trust. You know, if you're doing if you're reaching out to people for the right reasons, hey, I've got something for you. How do you know you've got something for me? Because you're five years as an engineer in the same company. I've got a
+
+Anthony Matejczyk (32:09.314)
+Yeah. Yeah.
+
+Gary Dillon (32:31.396)
+an amazing opportunity with a global company that I think you would be great for. Do you want to hear more? Of course I do. But like, you know, I'm not trying to sell like snow to an Eskimo. You know, I want it to be practical, you know, and I want to, I want to give some value. then it goes back to that KPI, that key person of influence, you know, where, Hey, I have something for you, you know, trust me on this. So that's my, that's my big take from it. You know, cost the optimistic that look, AI will, you know, do all the nice admin that I
+
+I actually don't like doing and then just leave me be to talk to really good candidates that are interested in working. Isn't that like that's enjoyable. get my team enjoy that.
+
+Anthony Matejczyk (33:09.166)
+That's true leverage. I like to think of trust as the currency of business. What you're able to do, it sounds to me, Dillon Engineering Services is leveraging AI to allow you to focus more on nurturing, building, growing that trust and influence on both sides of the equation. That's exciting to me. Well, Gary, this has been a wonderful conversation. I've learned a lot. I want to thank you and look forward to...
+
+hearing more from you and Dillon Engineering as you continue to leverage AI to do those things we just talked about.
+
+Gary Dillon (33:44.444)
+Sure. like for everyone that's listening, what I would say and I would recommend everyone to do is like, you know, start, get your, get your, your, um, your AI model, whether it's Chachi BT and pay your 10 or $20, you know, a month subscription, get it, get one, maybe try copilot. People are using Microsoft. Try copilot. If Jim and I, another one straightforward and try them, you know, like what's the, don't fear the, Oh, I don't like the answer. Put, give it the information.
+
+Anthony Matejczyk (33:59.33)
+Yes.
+
+Gary Dillon (34:13.51)
+and see what comes back. And start small. Don't try and AI, automate your most critical processes. But the ones on the side, the stuff that you don't like doing, try and ask Chachibiti or one of the other models what they recommend they do. But then on the next part of that, most important part, teach the humans in the company. Teach yourself.
+
+Anthony Matejczyk (34:38.892)
+Yes. Yes.
+
+Gary Dillon (34:39.772)
+You know, we, we take it for granted, you know, uh, and don't take the first answer that you see, you know, ask it, is this the right answer? And ask another model, is this the right answer? And ask people that are using it. Like, you know, I, I definitely, and we still do, I've done it for what, the last three years in a row. Got together a group of like-minded people that own companies similar to my own in different sectors. So we don't compete and we share the information and I could be on chat GBT for a year and.
+
+The golden nuggets that I learned from talking to other human beings like yourself, Anthony, is the secret sauce that you need to grow. And then the bottom, the last part of it is like just proactively govern. Audit your model, check it. The reports that come back, check are you happy with what you're getting back and you're not skewing off on a tangent you didn't want to go down.
+
+Anthony Matejczyk (35:12.91)
+Yeah.
+
+Gary Dillon (35:38.384)
+That really involves other people getting eyes on the same data and that's the human in the loop part again. Don't trust everything that comes back. yeah, for me, it's a game changer, absolute game changer. think we are probably, what are we, probably 50 % into this AI growth phase. think, as I said, companies that are going to win big aren't even created yet.
+
+Anthony Matejczyk (35:44.686)
+Truly.
+
+Yeah.
+
+Gary Dillon (36:06.79)
+probably 15 year olds, 16 year olds that are about to just launch billion euro companies like tomorrow. It's incredible what's happening. It's exciting.
+
+Anthony Matejczyk (36:07.118)
+Thank
+
+Anthony Matejczyk (36:13.986)
+Yeah. It is exciting. It is exciting. You know, it's funny because I think about that point you made about, you know, the roles that AIs have is going... The roles that AI will create haven't... don't exist yet and we don't even know what they are. And, you know, one of the things that... You know, you see so many surveys that talk about individuals using AI in the workplace.
+
+But by the same token, they're also saying, what I'm not getting yet from my employer is the training I need to be able to leverage those tools to modify my role to get the leverage I need. And I think your point around knowledge sharing internally within your company, but also across, because I imagine part of your conversation is, hey, here's how I'm using these tools to get better at what I do.
+
+Gary Dillon (37:06.138)
+Yeah, exactly. It's look, it's an exciting time. It's for some sectors and some people working in different areas and different roles. Yeah, it may be a concern, but everyone can learn what AI is, what it can do, the prompts, the feedback, the algorithms. There's so much learning and, know, why don't anyone with a laptop can just jump on and start to learn. There's free courses everywhere. There's YouTube conversations happening like
+
+Don't let it overtake, know, stay ahead of it is my big thing. And look, I struggle to stay ahead of it, but it's probably it's an area that I enjoy learning about. So let's see where it goes.
+
+Anthony Matejczyk (37:39.596)
+Yeah.
+
+Anthony Matejczyk (37:46.69)
+Yeah, indeed, indeed. Yeah, well, Mark Cuban, a US celebrity, I'm sure he said, I saw something he said that, you know, if you're not as a younger person, certainly younger than me,
+
+Gary Dillon (37:51.514)
+Yeah.
+
+Anthony Matejczyk (38:02.666)
+spending any minute you can learning as much as you can about AI, you're making a big mistake. So I think that's good advice you're giving. So and he's obviously testament to knowing what direction to go into. Well, Gary, this has been great. Thank you so much and have a great rest of your week.
+
+Gary Dillon (38:07.738)
+Absolutely, yeah. Yeah, yeah.
+
+Gary Dillon (38:19.14)
+Yeah, it was an absolute pleasure to talk to you, Anthony. Yeah, best wishes and luck. You're doing some great stuff there in the US. know, relationships between Ireland and the US are great right now. I love the country. I hope to get over there again very soon. Yeah, it's amazing. So best wishes.
+
+Anthony Matejczyk (38:21.282)
+Likewise.
+
+Anthony Matejczyk (38:35.022)
+Can you do something about the golf weather though on the west coast? No, beautiful plan. Congratulations on a great event. Yeah, it was amazing.
+
+Gary Dillon (38:37.628)
+We like a little bit of wind.
+
+Gary Dillon (38:46.246)
+Yeah, it was amazing. was amazing. Some guys loved it. Some didn't like it so much.
+
+Anthony Matejczyk (38:51.182)
+I know, yeah, yeah.
+

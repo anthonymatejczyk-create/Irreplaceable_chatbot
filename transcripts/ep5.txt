@@ -1,0 +1,284 @@
+Anthony Matejczyk (00:01)
+Hello and welcome to today's episode of irreplaceable the podcast that focuses on the human traits that organizations need to win in the age of AI. So today's topic is focused on the cultural and mindset shifts that are needed for organizations to take full advantage of AI. And my guests today are Alexandra Phillips and Marcelo Godino.
+
+Anthony Matejczyk (00:29)
+Alex, would you please introduce yourself?
+
+Alexandra Phillips (00:31)
+Sure, thanks Tony. Yeah, Alex Phillips, I CIO in the life sciences world for the last probably 12 years. And through that time, I've experienced a lot of the transformation we're about to talk about. So I'm excited to talk more about in particular what that means from a people perspective and a human capital perspective. So thank you.
+
+Anthony Matejczyk (00:52)
+Thank you, Alex. glad you're here. You are truly a technology business leader, as I've known you for the last, gosh, how many years. Yeah, Marcelo.
+
+Alexandra Phillips (01:00)
+A long time.
+
+Marcelo Godinho (01:04)
+Thank you Tony for having me. It's a really big pleasure to be here with you and Alex. But as you know, 18 years at UI, I have shifted toward technology as an investor and partner of Sapien Software. We help companies use tech to fortify their teams and culture and outside the tech world. I stay connected with a lifelong passion, community service,
+
+Marcelo Godinho (01:34)
+serving two non-profits in the Philly area in a board member capacity. That's a way for me to stay grounded in purpose while looking ahead. Thank you for having us.
+
+Anthony Matejczyk (01:48)
+Yeah, thank you. It's pleasure. So all right, let's get right into it then. So the first question is, I'm actually going to start with you, Marcelo. What are some of those organizational culture aspects and or mindset shifts that are needed as organizations begin to incorporate AI into their organizations?
+
+Marcelo Godinho (02:13)
+It's a good question, Tony. From my perspective, I think that when it comes to innovation, especially that one powered by technology, I think that no organization can truly thrive without two foundational elements. First one to me is a growth mindset. And the second one is a culture that encourages leaders to take risks. These are not just like nice to have thing.
+
+Marcelo Godinho (02:43)
+they are essential to me. And without them, even the most advanced technologies won't lead to meaningful or sustainable evolution or transformation, whatever you want to call. Tech may be the engine, but mindset and culture are the encores to make everything happen in the right way.
+
+Anthony Matejczyk (03:05)
+Interesting, Alex, as a CIO, what's your vantage point on this?
+
+Alexandra Phillips (03:11)
+Yeah, I completely agree with what Marcello said. And I think I would add, you know, it's creating a culture of adoption and it's reinforcing with your team members and your employees that this is about how we can improve collectively. so technology is one aspect of that. But as employees, as individuals, right, how do we grow through that?
+
+Alexandra Phillips (03:40)
+and opening your mind up to the adoption of the technology, right? And the opportunities it brings and how you can pivot, right, from a skills and experience perspective. So I think there's been a lot of focus on, you know, what AI means for jobs, right? And I think it's important to highlight if you look at sort of the evolution of AI, you know, relative to thinking about machine learning to RPA, you know, robotic process automation.
+
+Anthony Matejczyk (03:58)
+Yes.
+
+Alexandra Phillips (04:10)
+integration, which are all forms of new automation. And AI is just continuing that, right? And through that, we've looked at how we can continue to grow our employees and develop them so that they become complementary to that technology, right? Not eliminated because of that technology.
+
+Anthony Matejczyk (04:30)
+Yeah. You know, when I think about what you described, know, innovation and, you know, innovation brings risk and risk tolerance brings failure and occasionally. is, is call it tolerance for failure or a willingness to accept it part of this?
+
+Alexandra Phillips (04:52)
+Yeah, absolutely. think organizations need to understand that they and their employees learn the most when they fail, actually. We all love success, right? And easy to celebrate success. I think, you put it, embracing that failure and using it to learn and improve helps you. I think if you have success after success, when you
+
+Alexandra Phillips (05:21)
+when you hit failure, it can get a little harder to punch through it. Whereas if you experience it and you take that as a positive learning, I think that makes you much stronger, much more resilient down the road.
+
+Anthony Matejczyk (05:24)
+Right.
+
+Anthony Matejczyk (05:35)
+Yeah, you know, sort of a paradox there, which you mentioned that there's a real concern amongst employees that obviously artificial intelligence in many forms, agentic.
+
+Anthony Matejczyk (05:50)
+generative AI will take their jobs. And therefore it might make them call it more risk averse. You know, like I want to avoid making a mistake because that could cost me my job to the machine. But yet we think that embracing failure has to be an important part of how we operate in this new world, right? And, you know, I wonder if I'm an employee, how might I think about, and as a leader, how might I think about supporting embracing failure in the organization?
+
+Anthony Matejczyk (06:19)
+Any thoughts on that?
+
+Marcelo Godinho (06:24)
+I do, I can take that. I good point, right? So I think that there is always this paradox in terms of.
+
+Anthony Matejczyk (06:25)
+Yeah.
+
+Marcelo Godinho (06:34)
+short term, long term, and how you make these things work together. So I think that leaders as well as employees, they should embrace AI or technology as an opportunity to really evolve how work gets done. I think that one thing that can really put people in the defensive mode is like
+
+Anthony Matejczyk (06:55)
+Mmm.
+
+Marcelo Godinho (07:03)
+having them thinking much about.
+
+Marcelo Godinho (07:07)
+what we saw in the past when new technologies came to the workplace like RPA, robotics, process automation, right? We saw kind of, and we are seeing some headlines like, well, technology will replace humans, millions of jobs will disappear, bunch of data out there and blah, blah. But this is a kind of narrative that just creates noisy and confusion.
+
+Marcelo Godinho (07:37)
+If we have that thing being spread out, it just distracts leaders and people, employees and business from the real opportunity, which is use technology to reimagine the work. And the other thing is, I strongly believe and see many organizations out there, technology should never be approached as a tool of cutting heads, right?
+
+Anthony Matejczyk (07:47)
+Yes.
+
+Marcelo Godinho (08:07)
+really a chance to engage the workforce, explore the art of the possible, and empower people to do the extraordinary. having the flexibility to test new things, if something is not working.
+
+Marcelo Godinho (08:24)
+go test another thing and keep going. It's not a space for you to keep looking to the past and say, we are not going to do this because that's something that not happened. We didn't have sex in the past while adopting. So everything, if you go with the mode that we have to...
+
+Marcelo Godinho (08:47)
+transformed today and deliver results today not having the space to create and take risks. That's a big risk for any innovation. So people will not embrace the opportunity to evolve and really reimagine the workplace.
+
+Anthony Matejczyk (09:08)
+Alex, as a CIO, I know that you're constantly dealing with different investment requests, Capital intensive or otherwise. And one of the things I know organizations are facing is this sort of movement towards we need to be in AI, we need to be in it quickly. And...
+
+Anthony Matejczyk (09:34)
+You know, one of the things that's beginning to become revealed, New York Times had a piece in this just a couple of days ago is while the investments have been gigantic, the productivity gains have been modest, modest. so Alex is a, as a leader who, you know, has to govern a large amount of spend and, each dollar has an opportunity cost. How do you think about AI as a technology investment? Do you think of it as, you know, disruptive, you know,
+
+Anthony Matejczyk (10:03)
+Bet the farm or do you think of it as let's think of it more of like just as another powerful automation tool or something in between. I'd love to get your thoughts on that.
+
+Alexandra Phillips (10:11)
+Yeah, it's a great question, Tony, because you hear, know, AI is all over the news. It's in every article you read. It's in every research article I seem to stumble across these days that get sent to me is about AI and what it means. And I do think it sort of falls somewhere in between. I certainly believe and I think we are seeing it as being a truly disruptive technology. really is going to be a differentiator. But you made the point and it's a good one that.
+
+Alexandra Phillips (10:39)
+When you dig into that and you start to look at how organizations are using AI today across the spectrum of industry and size, you haven't seen necessarily the...
+
+Alexandra Phillips (10:52)
+the applications of AI that have been sold to us, right? You see the big headlines of the investments that organizations like Meta and OpenAI are making and betting the farm on this. And I think they are looking down the road, but I would look at this like I would look at any investment that I would make within the organization is, what...
+
+Alexandra Phillips (11:14)
+you know, what value proposition does this bring to me and my organization, right? Is it productivity gains, is it efficiency gains? Is it truly a differentiator for me within my product set or the services I offer as an organization and how I can intertwine that to offer services to my customers? So do I understand that? have I taken the time, like I would do with any other big, large technology investment, have I taken the time to really understand the use case within my organization? Do I understand
+
+Alexandra Phillips (11:44)
+Can I measure the return of investment that will bring to me? And can I measure that? Can I track that? And then...
+
+Alexandra Phillips (11:54)
+You know, and then taking it through the process of either a proof of concept or, you know, a pilot and breaking that down into sort of manageable chunks, right? And see what kind of value I get, learn from that, and then pivot as need to. A lot of organizations, I think, with AI recently have sort of, to your point, I have to be in it, right? So I'm just going to, I'm going to find some tools. I'm just going to, you know, I'm going to try a bunch of things and I'm going to see where I land. And what they're, you know, what you're finding is these large investments.
+
+Alexandra Phillips (12:24)
+without really sitting down understanding.
+
+Alexandra Phillips (12:27)
+My use case, also what we talk about AI AI is a very broad term. means a lot. And there are a lot of different tools out there, depending on what it is you want to do, right? Whether you're talking about gender AI or agentic AI, do you want open source? Do you need security? And how do you think about those sorts of things? A lot of organizations, I don't think have taken the time to really sit down and understand that. And so I think you're starting to see, as we're learning from some of these early adopters, right? That you do have to take this through that, that sort of process. So reaffirming those
+
+Alexandra Phillips (12:57)
+basic business skills that we have and understanding and applying those. And then working our way through that. I think AI has a ton of potential. But I think a lot of organizations need to take measured steps to understand what that's going to mean.
+
+Anthony Matejczyk (12:59)
+you
+
+Anthony Matejczyk (13:13)
+Got it, got it. You know, I was talking to a former colleague of mine who, like Marcelo, spent a lot of time in professional services, executive capacity, and he's working with a big client now, and his observation, who is going through a investment cycle with AI, and what his observation was is that if AI's potential is realized, to your point earlier about Marcelo, about not being a destructive,
+
+Anthony Matejczyk (13:42)
+factor, but a additive factor that everybody in the organization is going to essentially feel like they got a promotion, meaning they're going to be doing a higher level of work than they were in the past. Not, not everyone, right. But those who want to kind of go on that journey and accept AI and, and, and work with it. So my question that it, that leads me to is, you know, what are some of those
+
+Marcelo Godinho (13:42)
+Mm-hmm.
+
+Anthony Matejczyk (14:08)
+in order you know, if you get a promotion, usually what got you there ain't gonna get you there, right? So what are some of the capabilities you're seeing in your organizational, you know, Alex is a leader in business technology and Marcelo is a leader in a software company. What are some of those sort of human capabilities that you think can have to be kind of increased or muscle built in organizations if AI does get that foothold? I'll, whoever wants to go first will figure it out.
+
+Anthony Matejczyk (14:37)
+first to the line.
+
+Marcelo Godinho (14:41)
+I can take that Tony and I think that the first capability is less is killed to me is critical thinking. I think that it's in connecting to what Alex just mentioned about the basics ROI those type of things. So it's very common to see business leaders energized.
+
+Anthony Matejczyk (14:42)
+Okay.
+
+Marcelo Godinho (15:10)
+by technology, But I would say far fewer are deeply engaged in understanding the actual problem that they need to solve, right? So what is the use case? They are under constant pressure and always racing against the clock. and when...
+
+Marcelo Godinho (15:34)
+that things happens, it's very common to see they asking for benchmark data. What my competitor is doing and I should be doing just as well.
+
+Marcelo Godinho (15:46)
+know, benchmarks can offer useful insights as we know, but there's not a substitute for critical thinking, right? And asking the right questions, making sure that you have a business case in front of you, going into chunks like Alex mentioned, right? And drive really meaningful interventions that will be sustainable. Otherwise, it's just another new technology that you're gonna bring to the workplace.
+
+Marcelo Godinho (16:14)
+and you are not transforming nothing. So I think that when it comes to critical thinking, Tony, I think that...
+
+Marcelo Godinho (16:22)
+basic questions that every leader should ask. Is there a process issue that needs fixing? And I know that lots of companies out there, they hate to address that thing because that's the heavy lift of every transformation, Skills gap that must be addressed. Do I have the right skills for the future state and how I close the gap between the current state to the future state?
+
+Marcelo Godinho (16:51)
+That's another challenge. Lots of companies are talking about massive transformation, but few of them are really transforming and equipping people with the skills and capabilities that they need for the future. It costs money. Maybe the short-term decision is let's hire someone else new in the market.
+
+Marcelo Godinho (17:14)
+But that's also risks associated to that kind of a mindset or decision. And the first thing to me is when it comes to capabilities is the question that is, do I need to have all these new capabilities in house? Or it brings up an opportunity to think about strategic alliance and partnerships.
+
+Marcelo Godinho (17:40)
+And by teaming with someone else out there, I can build that muscle that will help me achieve, not necessarily faster, but in a more sustainable way, what we wanted to achieve for the future. So that's a type of kind of the way how I see in terms of building capabilities and muscles to whenever you go to a transformation and even with AI learning.
+
+Anthony Matejczyk (18:08)
+Fascinating. Alex.
+
+Alexandra Phillips (18:10)
+Yeah, I know those are terrific points. And I think just to build off of what Marcella was saying, you know, those strategic partnerships, right? Again, kind of going back, you look at AI, there's so many technologies out there. So which one do you pick? Which one do you partner with? You know, my approach has been to talk to some of the vendors who are more, more
+
+Alexandra Phillips (18:32)
+platform vendors who have access to all of the various open AI technologies. they bring that expertise, to Marcello's point, they bring the expertise in. I don't have to figure out which one I have to build internally, right? Yet what I can focus in on is what's my use case? What is the business value this brings to me? And then Lever's those strategic partnerships to bring the skills in until I understand and can prove out what I think and where I think that value proposition is. And then how do I then begin to build that skill internally? I think one other thing I
+
+Alexandra Phillips (19:02)
+would call out to in terms of that sort of shift that we need to begin to see in skills within our teams, particularly coming from my perspective on the technology and as a CIO, is having people in the organization across, particularly in my function, have a customer focus. It isn't just that it's not the technology. Yes, we are technology people. And of course, we love that. approaching every...
+
+Alexandra Phillips (19:27)
+interaction with our business, every interaction to use case of what is the customer want? What would help the customer? Do we understand that? How do we talk to them? And a lot of technologists or IT folks don't think that's their job. It absolutely is their job, particularly when you're talking about something like AI. Do you understand what the customer wants? But particularly as you think about
+
+Alexandra Phillips (19:48)
+extending AI into your products or services. But even internally, in terms of how we get better, how does our customer want to service them better? really, customer focus has always been something we've talked about. I think this just continues to really reinforce that even more because I think in AI, the use cases are absolutely critical. And they've been, I think, the tripping point for a lot of organizations to date.
+
+Anthony Matejczyk (20:11)
+Interesting. Yeah. You know, when I think about customer, you have internal customers and you have external customers, obviously. And I know you both have dealt with both and continue to, you know, and I think about this, I think it was a used term paradox Martello earlier. You know, we have, I think a need for thoughtful, deep thinking around the change implications of
+
+Anthony Matejczyk (20:39)
+artificial intelligence and organizations. But Marcel, you raised the sort of paradox of the fact that most business leaders are in a hurry. You know, so they show me the money, you know, I get it, but show me the money. So is there any advice you could share as far as how to kind of bring those two things less in conflict?
+
+Marcelo Godinho (21:06)
+I think that transformation has become a of a buzzword. And I think that when it's not anchored in meaning, it just breeds anxiety and fatigue across the organization. think that a couple of things that I see to your question. So the first one is...
+
+Marcelo Godinho (21:29)
+the need of crafting a compelling vision, right? So without a clear destination, even the most ambitious change, we will lose momentum. So this is the first thing, craft a compelling vision. Second thing to me is engage key influencers early, right? Make the conversation meaningful and empower
+
+Marcelo Godinho (21:56)
+then to really be the catalyst of change and not the passive recipients of the message. And the first thing to me is lead with transparency.
+
+Marcelo Godinho (22:11)
+you know, put transparency as a non-negotiable value. People follow leaders they trust, simple, simple like that. And I feed that to one of the comments that Alex provided earlier about ROI and metrics and really set realistic metrics, right? So you can't transform today and show the money tomorrow, right? Sustainable change takes time. That's the reality.
+
+Marcelo Godinho (22:41)
+And my last piece is with that set on is it's a marathon. It's not a sprint. So it demands patience, the culture of taking risks and on top of everything, consistent leadership. That's it.
+
+Anthony Matejczyk (22:49)
+Yeah.
+
+Anthony Matejczyk (23:01)
+Thank you. Alex, from your vantage point.
+
+Alexandra Phillips (23:04)
+Yeah, I I agree with everything that Marcello said. think the other thing I I think I'd focus in on is, you know, breaking it down into manageable pieces, right? You know, and Marcello's right, when you talk about transformation, right, it's a big word and it typically means big change, right? And I think when you approach it from the perspective of yes, our...
+
+Anthony Matejczyk (23:15)
+Hmm.
+
+Alexandra Phillips (23:26)
+Our North Star, our end goal is to be here. But let's talk about how we can get there incrementally, right? And starting to get some of those quick wins, starting to build the knowledge, build internally some experience in this, learn from that, fail fast, and then go to the next opportunity. And as you build, you'll get faster, right? So getting to that quicker happens, but you don't lose sight of the steps that make, the proper steps.
+
+Alexandra Phillips (23:53)
+that you need to take to keep that discipline. So I think that's the other piece, right? Is everyone wants to talk in terms of big transformation and we're going to do this and isn't it great? But I think every mountain you climb steps one step at a time, right? So when you're looking at the peak, seems like it's really far away, right? But if you can break this down into sort of those manageable pieces and celebrate those wins with your team.
+
+Alexandra Phillips (24:19)
+Right. And then build off of that. And then that journey doesn't seem so daunting.
+
+Anthony Matejczyk (24:24)
+Excellent. That's very helpful. I'll leave us with, I'm gonna ask you to sort of a pulse question. Alex, you've been a chief information officer for a number of years across different industries and you've seen a lot of things come and go. Marcelo, you've worked, when you were at EY, you worked with large clients on big things and you're now in a role where you're leading a help.
+
+Anthony Matejczyk (24:53)
+lead a software company that's going to add tremendous value in the HR space. So are you as leaders optimistic about the adoption of AI in the, whether it be your organization or others that you work with, or are you pessimistic or a little bit of both? And I will start with Alex on that one.
+
+Alexandra Phillips (25:18)
+I'll say I'm cautiously optimistic. You know, I think, and we've seen a lot of, you know, a lot of evolution in technology and AI as well, as I said before, is just an extension of, you know, others that have come in its past, right, from the machine learning to RPA to integrative middleware technologies. It's all been an evolution that's gotten us here.
+
+Anthony Matejczyk (25:20)
+Okay. Okay.
+
+Alexandra Phillips (25:44)
+I think...
+
+Alexandra Phillips (25:46)
+I do feel that AI has the potential to be differentiating for a lot of organizations. I put the cautious in front of it for all of the reasons I think we just spoke of, which is it's very easy to get caught up in the hype of this technology. It certainly gets a lot of air time, but it does highlight how transformative it can be. think organizations have to remain disciplined. And then we talked about today.
+
+Alexandra Phillips (26:16)
+disciplined and you know do not lose sight of the value of your people and what they bring to the table because they will be the ones that will allow AI to be transformative for you. If you don't, if you take them out of the equation then AI just becomes another tool and so those are the things I would focus on.
+
+Anthony Matejczyk (26:39)
+Thank you for that, Marcella, how about you?
+
+Marcelo Godinho (26:42)
+I'm on the same boat of Alex. think that, again, I see many organizations and leaders really excited with technology. And I think that there is a big mistake starting a transformation with technology at the center. The other way, I see few organizations really willing to spend time in terms of building the foundations with processes.
+
+Marcelo Godinho (27:12)
+culture and people. So these are the things that you need to spend time on because if it should be only about technology, that should be easy. That shouldn't be a problem, right? As long as you have the money to spend. But that's it. So I think that...
+
+Marcelo Godinho (27:31)
+Every organization, if you have the right mindset and leaders really willing to spend time in terms of driving the right interventions when it comes to people, culture and process, that's the right thing to do, then technology will come and will as an enable to make everything else happen.
+
+Anthony Matejczyk (27:53)
+Well, thank you both. This has been a fantastic conversation. I've learned a lot and more to come, more to come, right? Every day is different. So thanks again, both Marcelo, Alexandra, really appreciate your time and most importantly, your insights.
+
+Alexandra Phillips (28:07)
+Thank you. Thanks, Michelle.
+
+Marcelo Godinho (28:08)
+Thank you, Tony. Thank you, Alex.

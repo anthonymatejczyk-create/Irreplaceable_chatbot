@@ -1,0 +1,10 @@
+streamlit==1.58.0
+anthropic==0.105.2
+python-dotenv==1.2.2
+langchain
+langchain-community
+langchain-chroma
+langchain-experimental
+langchain-text-splitters
+fastembed
+chromadb

@@ -1,0 +1,371 @@
+Anthony Matejczyk (00:03.283)
+Welcome to the, we're irreplaceable. Welcome to irreplaceable, the podcast. I'm gonna start over. It's going to.
+
+Anthony Matejczyk (00:17.021)
+Welcome to irreplaceable, the podcast that explores the human traits that businesses need to win in the age of AI. Our topic for this episode will be none other than the human traits of curiosity, creativity, and critical thinking. I'd like to introduce our two guests for this episode. Jason Malicki is principal of Rattleback, the marketing agency renowned for helping professional services firms turn bold ideas into measurable growth. For more than two decades, Jason has advised leadership teams
+
+on how to sharpen their value propositions, build rigorous thought leadership programs, and translate strategy into demand generating content. Jason co-hosts the podcast, Rattle and Hum, I'll edit that out. Jason co-hosts the popular Rattle and Hum podcast. Sorry, Rattle and Hum, Jesus. Jason co-hosts popular Rattle and, Jason co-hosts the popular Rattle and Pedal podcast.
+
+Jason Mlicki (01:05.666)
+Rattle and pedal.
+
+Anthony Matejczyk (01:15.869)
+Dr. Mark Morrone is Director of Global Insights. All right, I'm gonna start over, guys.
+
+Anthony Matejczyk (01:22.921)
+You know, I'm gonna read, just read this, I'm gonna start over the whole thing, is that okay? Okay.
+
+Jason Mlicki (01:26.803)
+yeah!
+
+Your time.
+
+Anthony Matejczyk (01:30.783)
+Welcome to Irreplaceable, the podcast that explores the human traits that businesses need to win in the age of AI. Our topic for this episode will be none other than the human trait of curiosity, the human trait of creativity, and of course, critical thinking. I'd like to introduce our two guests for this episode. Jason Malicki is principal of Rattleback.
+
+the marketing agency renowned for helping professional services firms turn bold ideas into measurable growth. For more than two decades, Jason has advised leadership teams on how to sharpen their value propositions, how to build rigorous thought leadership programs, and how to translate strategy into demand generating content. Jason co-hosts the popular Rattle and Pedal podcast.
+
+Dr. Mark Morrone is Director of Global Insights at Harvard Business Publishing's Corporate Learning. Just rebranded this week as Harvard Business Impact, where Mark is responsible for research-based thought leadership to support clients globally. For over 20 years, he's been in the training and performance improvement business.
+
+researching, writing, and speaking about workplace issues. Mark's published numerous articles and white papers on leadership, corporate culture, and employee engagement, and co-authored two books on sales strategy. So guys, let's get into it. So here's my first question. In the age of Gen. AI, what really will the traits of curiosity, creativity, and critical thinking be even more important for business leaders? So Mark, I'd like to start with you on this one.
+
+Mark (03:23.372)
+Yeah, okay. Thanks. Thanks, Tonya. Thanks for having me on. Yeah, no doubt. I think the answer is yes, they will be more critical. And I recently ran across an academic paper that really supported this out of Oxford University. And they found that AI-focused roles are nearly twice as likely to require these types of skills, the critical thinking and the creativity, what have you, compared to non-AI roles.
+
+And so a really fascinating study. And when you think about these kind of three, the three C's, Curiosity is about asking questions. You know, what, why, how, what have you. AI can generate answers, but leaders still need to ask the right questions. And, you know, as I've said before, know, curiosity really comes from our experiences, our perspectives, where we went to school, where we worked.
+
+everything around that goes into defining the questions that we pose, That makes us curious. So that makes it really kind of a unique human capability. And so those leaders who are curious can guide AI to help explore new possibilities, not just kind of repeat the old ones, right? Now, I think the second C, creativity is all about innovation, right? And that's, I think, what differentiates
+
+and what can differentiate businesses because AI levels of playing field, but creativity is really where the competitive advantage could come. And that's the human edge, if you will, that allows people to imagine what hasn't been done, right? Reframing challenges, rethinking business models, connecting disperse or disparate ideas. And so,
+
+clearly really, really important, I think. And then when you get to critical thinking, you mentioned critical thinking. That's what I think ultimately will be important for ensuring that AI produces not only the right results, but ethical ones as well, right? And again, it's about having that ability to critically think about the questions that were being asked of it, how it works, and then confirming and validating
+
+Mark (05:49.313)
+the output, right? So that's all that critical thinking thing. And what we're seeing in some other articles as well is that people are losing these skills in a sense when they allow gen AI or AI in general to do these things for them, right? You just pose it a question and then you kind of run with it. And it's that cognitive offloading that they talk about.
+
+Jason Mlicki (06:08.887)
+Yeah.
+
+Mark (06:16.192)
+That's really resulting in some of the decline in critical thinking, especially in, you know, and, kind of one last point, and then I'd like to turn it over to Jason and get his thoughts back to that study from Oxford that I just mentioned. Really interesting. They also found that as AI roles grow, the number of non AI roles that require these skills are increasing as well. And so what we're really seeing then is.
+
+Jason Mlicki (06:21.015)
+Yeah.
+
+Anthony Matejczyk (06:41.277)
+thing.
+
+Mark (06:44.832)
+that critical thinking, creativity, curiosity as unique human skills becoming more important in business overall, not just in the realm of AI.
+
+Jason Mlicki (06:55.212)
+Yeah. You know, Mark, had coming into this, I had fixated on the word curiosity. And so that was where my head was. And you took it so much deeper. you know, for a living, we work with subject matter experts to help bring out their best thinking. That's how we make a living as an agency. Right. And what I've noticed is that a number of experts that will do something that I call they're outsourcing their thinking to AI and they'll say, let me ask my co-pilot. Right. And so.
+
+Anthony Matejczyk (07:03.347)
+Yeah.
+
+Jason Mlicki (07:24.966)
+and what I've been coaching them to do is I tell them you're using AI backwards. So you don't want to use AI as an answer engine. You want to use it as a question engine. You want to go to it and say, okay, I want to develop thinking on this, or I want to think about this topic. What are the questions that I need to be asking to, to, get the right answers? And when you do that, all of a sudden AI functions like a thought partner, not like a, an outsourcing of your thinking.
+
+And we've just seen that work a lot to just shift the way you approach it. And it lets and it keeps the critical thinking from atrophying because it is easy to read the responses it gives you and think, it seems so coherent and it makes total sense. But you have to remember it's a large language model that predicts the next word based on the last one, based on everything that's ever been published. So it's giving you by definition the
+
+I always talk about zigging and zagging. It's giving you the world's zig and the human's job is to zag to figure out where the other direction is that we need to go. And so that's the best way we've found to accomplish that.
+
+Anthony Matejczyk (08:36.094)
+Jason, it's an interesting point because I was gonna ask you both about how can GenAI be an enabler of curiosity? And Jason, as you've worked with clients on this, you found that they're becoming sort of more curious as they dig in and ask AI to provide them the questions? In other words, is there a closed loop learning process?
+
+Jason Mlicki (08:59.198)
+You know, I think to your point it all depends on the individual, you know I thought a lot about this too when you set it up. It's that there's I think about so many people So many managers and mark I'd love to hear your thoughts on this they manage from their experiences So the way that they manage the people that work for them is based on their experiences in a role or in a job over time But those experiences are based on something that happened 10 years ago 20 years ago five years ago
+
+Anthony Matejczyk (09:02.428)
+Yeah.
+
+Jason Mlicki (09:25.728)
+even one year ago may not be as relevant as it used to be. So it seems to me that we need managers that are curious because the people that are reporting to them are working in a different environment than they develop their skills in. And that's okay. There's a big discussion now about this idea of the pyramid-shaped organization disappearing and it becoming a diamond.
+
+And there's a lot of people that are freaking out about this. And I think it's overblown. And the reason I think it's overblown is I think that they think that the way that they learned and built their expertise and their knowledge is going away, but they don't recognize it's going to be replaced by different forms of learning. So it's not like senior leaders of tomorrow are going to suddenly not have any knowledge. They just will have acquired it a different way.
+
+Anthony Matejczyk (10:14.174)
+interesting.
+
+Mark (10:14.262)
+Yeah, yeah. And you know, we did a study last year, we talked about leaders managing their paradigms and patterns. And it's all about how people make decisions based on what you were saying, Jason, this perspective that they've always come from, right? Their leadership style, what's worked in the past, and questioning those and challenging them.
+
+really results in having a much broader mindset to allow that learning, right? And I think to your point too, when we talk about learning, it's really, you know, to me learning has really become the new competitive advantage. And it's moving so fast and the skills are evolving so quickly. That's not an easy thing to do. And it's not, does it mean, it's not as simple rather as just going and taking some modules or, you know, taking a course.
+
+It's about understanding your business and how it's changing. know, maybe we'll talk about agents in a few minutes, but it's really, really critical to understand how to make decisions around what agents you use and where they're to fit in and how they work with people if you don't understand your business, right? And if that's really changing quickly, you better be learning.
+
+Anthony Matejczyk (11:34.184)
+Yes.
+
+Jason Mlicki (11:39.608)
+You Mark, you and I have talked offline a couple of times about the future of training in general, corporate training in general. And I wonder if what you just said is basically the future of training is teaching people how to learn because so many people don't know how to learn. they did, and they ha and in their defense, sometimes they haven't learned how to learn. I'll give a bad example, but you know, my kids, I, about lost my mind one day. This was during COVID.
+
+because I found out in their social studies class in middle school, the teacher was giving them PowerPoint decks with fill in the blank holes for note taking. So she'd give a lecture and they would just fill in the blanks. That you're not learning how to learn. You're not learning how to hear someone present an idea and hear what's important and take good notes, right? That's been completely wiped out of this particular class. And how many people are like that? That have been come up through an educational system, whether it's college or even grad school where
+
+It's so structured and so contained that they don't know how to learn. So yeah, super random. Yeah. Yeah.
+
+Mark (12:39.628)
+Which gets back to that critical thinking, As a necessary component.
+
+Anthony Matejczyk (12:43.634)
+Yeah, yeah. know, a related point I wanted to talk about was around, you know, Jason, in your world of professional services, you know, where you're calling on clients and you've talked about how it's important to be thinking less about being a know-it-all, you know, coming in with the answers and becoming more of a having a learn-it-all mindset, right? And you're obviously on the bleeding edge, you're facing off with clients and they're looking to you
+
+to basically make them successful. How is the learn it all mentality working for you? And secondly, how much patience do clients have for that approach?
+
+Jason Mlicki (13:31.246)
+Well, that's why, well, there's a really hard questions, right? I first became aware of this notion of the know it all and learn it all from a client of ours by the name of jump associates and a guy by the name of Dave Patniak. talks a lot about this. And if you think about consultants in general consultants, consultants built their living on pattern recognition, right? That was what consultants did. That's what best practices is. Best practices is we looked at hundreds of companies that do this. We picked out the ones that did it best.
+
+Anthony Matejczyk (13:42.014)
+Hmm. Yeah.
+
+Jason Mlicki (13:59.702)
+And now we've said this is what they are. But you think about ChatGPT or any large language model, it's the ultimate know-it-all. It knows everything. It has consumed every piece of public content the internet has. If you have an enterprise license inside of a large corporation, it's consumed every piece of content your organization has that's not public. So it's the ultimate know-it-all. You can't compete with that as the know-it-all. So I think
+
+In that particular role, consultants themselves need to rethink their personal value propositions. It's not about pattern recognition anymore. It's sort of about, you know, having the willingness to put themselves out there and learn. And then also to the clients say, you know, I don't know. I don't know the answer to your question. We know the prevailing answer to the question is X, but I don't think X is right. And I think we need to explore it further together and we need to be curious enough and have enough critical thinking to try to go find Y.
+
+There's probably a better way to do this than the way we've been doing it, right? So those to me in our world, those are the consultants that are going to win. Those are the ones that are going to win in this era when the ones that recognize that my job as pattern recognizer is gone. That's unnecessary anymore. Nobody needs that.
+
+Mark (15:11.392)
+Yeah, that's a tough thing too, because they all have playbooks, they all have formulas, right? And that's what allows them to maintain high margins. that's so that's gonna be a challenge, right?
+
+Jason Mlicki (15:24.078)
+100%.
+
+Anthony Matejczyk (15:24.958)
+Yeah, and I'm, as someone who's been in that business, I'm a non-believer in the notion of best practice. And I think it has, and it has to do, I think, Mark, with the point you made just a
+
+Jason Mlicki (15:35.666)
+Yes.
+
+Anthony Matejczyk (15:48.703)
+And what your business needs may have absolutely nothing to do with what other businesses in your category do. And, you know, I just think that's becoming more more relevant to your point about differentiating as a professional services firm. Right? If I can, to your point, write a really good prompt in a Gen. AI tool, so can everyone else. Right?
+
+So what is it you're doing about learning about someone's business in a way that's immersive and allowing them to think about what's unique and differentiating for you? Yeah.
+
+Jason Mlicki (16:26.478)
+Best practices are worst practices, right? More often than not.
+
+Anthony Matejczyk (16:31.371)
+Agreed, agreed, agreed.
+
+Mark (16:33.174)
+But I think, having said that, Gen.ai could be a really, and probably is, a really valuable tool for helping people get outside of that and really think of different ways of different perspectives and different ways of looking at a problem or a challenge and different ways of thinking about it, as bringing in as a thought partner, if you will.
+
+Anthony Matejczyk (16:58.93)
+Yeah, yeah.
+
+Jason Mlicki (16:59.852)
+Yeah. You know, Mark, you and I do a lot of research. You do a whole lot better than I do, but we both do research. And one of the things I've loved using AI for is whether it's qualitative research, quantitative research, whatever we're going to do, we're developing the instrument. And I ask it, I say, hey, what are the questions I'm not thinking about that I should be asking? And often it gives me things I never even thought to ask in ways I never thought to ask them.
+
+And so it's again, it's a really good thought partner in that regard. Now, can I do those with my peers? Of course. but you know, we've talked about some of the, the, the benefits of kind of maybe being real time or, or, or having that kind of like explore, helps me explore my own brain a little bit more, if that makes sense. For having the conversation with my peer before asking Mark, Hey, Mark, what do think about this?
+
+Mark (17:42.72)
+Yeah.
+
+Anthony Matejczyk (17:44.424)
+Yeah. Yeah. You know, this one's no, no. sorry. Sorry, Mark.
+
+Mark (17:47.341)
+And I think it's, sorry, Tony. Yeah. And I was just thinking too, really that can bring out, especially for a consultant can really bring in a subject matter expert from their client organization and that industry before even actually starting to work. Right. And, and it's almost like having, Hey,
+
+a director from pharma or a sales manager, sales leader from pharma sitting right next to you and engaging with it to understand so you can, you don't go in with just a hammer, kind of one size fits all.
+
+Anthony Matejczyk (18:24.286)
+Yeah, you know, I was just thinking about Jason, this flipping the script that you've talked about here, you know, regarding using a generative AI to develop questions that are, you know, impactful, irrespective of what tools you use and irrespective of the outputs, you as a thought partner have to to curate those questions, right? And you've got to say, here are the ones that the client really needs to think about. And let me explain to you why, right?
+
+the volume of their and the depth of your beard, but at end of day, it's you who's looking at them and saying, here's the ones I want to put in front of you and slide across the desk and discuss.
+
+Jason Mlicki (19:03.02)
+Yeah, and.
+
+I think Mark put that really well a little bit earlier, just this idea of it's the critical thought that you take after that activity and say, wait a minute, are those the right questions? Maybe those are the wrong ones. Which ones can we throw away?
+
+Mark (19:26.188)
+There's an HBR article came out, I think just a few weeks ago, it's called the AI in the Boardroom. And they did this case study with a footwear manufacturer out of Austria. And consultant came in with Gen A, with the board leaders, senior leaders.
+
+Anthony Matejczyk (19:46.824)
+Hey Mark, you wanna start the one over?
+
+Mark (19:48.107)
+Yeah.
+
+Jason Mlicki (19:48.336)
+You
+
+Anthony Matejczyk (19:52.786)
+Take two.
+
+Mark (19:52.879)
+How should I start it? My head was two sentences in front of me. Yes. Yeah. Okay. So this great example from an HBR article a few weeks ago entitled AI in the boardroom. And it was fascinating because, you know, they took this sort of an old type industry footwear manufacturer out of Austria and a consultant came in with Gen. AI with their senior leaders.
+
+Jason Mlicki (19:57.847)
+I don't remember.
+
+Anthony Matejczyk (19:58.524)
+AI in the boardroom.
+
+Mark (20:23.548)
+And they took them through an exercise to identify new product areas, right? What are some potential product areas? And so at end of the day, something that took six weeks, they got done in four hours. But the real incredible thing that the researchers found and the consultant found was that because you had these subject matter experts, right? People who knew their own functional area really, really well, that they could debate the outputs.
+
+of Gen.ai and say, you know what, that makes a lot of sense. That doesn't make sense because, you know, here's our financial situation or here's our, here's been our go-to-market. We need to maintain their brand or this is a really great idea. And so it brought them together in sort of a closer way in learning about AI while learning with AI. Right. And it was just, it's a fascinating, Tony, maybe you could post that or something. I can send it to you, but.
+
+fascinating case study and using it at that senior level.
+
+Jason Mlicki (21:25.678)
+So they almost collaborated better, enough.
+
+Anthony Matejczyk (21:30.504)
+Yeah, yeah. know, Mark, what I can do, I'll edit this out, but if you send me the link and if HBR is good, I can do exactly that. I can put it up at top to say, know, if you're interested reading this article. Yeah. And similar, Jason, with your podcast, if you have a link to that, I'll do the same thing. Yeah, yeah. Cool. Okay.
+
+Mark (21:41.388)
+Okay, sure.
+
+Jason Mlicki (21:44.908)
+Yeah, sure.
+
+Mark (21:48.204)
+The Oxford study is really interesting too though, and I mentioned before, I'll give you that. are you, I think I sent you everything, Okay.
+
+Anthony Matejczyk (21:51.869)
+Yeah, I read it. Okay. So great. So next question. So Microsoft's recent work trend index annual survey created a lot of buzz, both in the learning space and the technology space and just in business in general and led to several companies having CEOs issue manifestos about the use of AI in the workplace.
+
+in a large part because what they're seeing is somewhat transformational to say the least. But yet, one of the things I thought was interesting I wanted to chat with you about is, similar to your point earlier, Mark, irrespective of the fact that AI is going to and is currently transforming the workplace, the need for the human capability of innovation through things like curiosity, creativity.
+
+critical thinking is more important than ever. So my question for you guys is, what are some things that business leaders can do practically to help generate more innovative thinking in this new era we're in?
+
+Mark (23:07.116)
+Yeah. I mean, that was a fascinating report about the Frontier Firm, right? And, you know, it really sort of talked about, I think, as that answers your question, there are things like hiring digital employees, understanding which are the right ones to hire, what's the right human agent ratio, how do you scale it, that kind of thing. as I was reading that and thinking about what leaders really need to do, a couple of things came to mind, one of which is...
+
+Anthony Matejczyk (23:25.075)
+Yes.
+
+Mark (23:35.201)
+rethinking of how performance is measured and rewarded, right? Because we tend to think of, right, efficiency, output, productivity metrics. I think we need to start recognizing things like experimentation and learning and idea generation, right? And how do we measure the performance output of those types of things? The second thing that kind of came to mind was this
+
+Just the idea that, you know, all of us, I'm sure, right? We're in meetings all day long, or we're doing admin tasks. How much time do we really have for unstructured thinking, for like really sitting down and doing cross, the deep thinking, reflection, this kind of cross pollination. And I think there's a real opportunity there for leaders to say, look, we need to build this into our everyday work activities, you know, make it something intentional and formal.
+
+that this is part of our work, right? This unstructured thinking time, this deep reflection. And then the other thing that I think is really important, and this is something that came out in that HBR article I referenced, is this idea of creating this environment of psychological safety, right? Because that's so important that leaders need to model curiosity from the top, which means asking questions instead of providing answers, right?
+
+And it also means allowing others to provide input and to feel free to kind of put themselves out there to express their ideas and their innovative thinking and their creativity. And so that psychologically safe environment is really, really super important modeling that curiosity from the top. And I think finally, maybe just thinking about
+
+sort of the human stack of skills rather than just the tech skills, right? So we're bringing in AI, we just need to train everybody on how to prompt, maybe coding, Gen. AI, how to build agents to think about those skills that we've been talking about here in addition to, know, empathy, storytelling, design thinking, all these skills that kind of fuel this creativity, right? So that's what I was kind of thinking that was
+
+Mark (25:58.133)
+a bit missing from that report and what leaders can do.
+
+Anthony Matejczyk (25:59.881)
+Yeah. Interesting.
+
+Jason Mlicki (26:03.116)
+Yeah, I can't follow that. mean, that's he, Mark laid out exactly what you need to do. You know, I, you know, what I find interesting that this is kind of conceptual, but my daughter goes to Denison University, which is a small liberal arts school in, in, in Ohio that I also an alumna, and alumna. And I was out there for a campus visits within the last 12 months and they're building a new data and analytics center, which you don't really think of data and analytics.
+
+Anthony Matejczyk (26:16.158)
+Yeah.
+
+Jason Mlicki (26:32.43)
+in liberal arts going together. And so I sat in to talk about what they're building. And then the first question came from, you know, a parent who clearly had more of a STEM background and a data background because he knew this stuff real well. And he's like, why are you investing in data analytics right now? This makes no sense. And is there going to be a future in data and analytics for people? And, you know, the answer was exactly what I thought it would be. It was like, this is the best time.
+
+Anthony Matejczyk (26:51.134)
+You
+
+Jason Mlicki (27:01.154)
+to be in data analytics. The problem is that, and it's the best time for liberal arts school to be in data analytics because it's this intersection of the STEM skills you need to understand how these things work and the human skills you need to be able to communicate and work with other people and work together that you learn how to think and critically think in liberal arts school. And so I just feel like there's this like interesting moment where it's like, you know, you have to be able to understand how this stuff works, but you also have to be able to work with.
+
+Anthony Matejczyk (27:16.584)
+Yes.
+
+Jason Mlicki (27:30.902)
+work together as humans. So to me, it's as many opportunities as you can create to collide people together, I think is maybe would be my billet on top of what Mark said, is just as a leader, like any chance I can get to bring people together, I'm gonna be better for it. Even having conversations like this, I learned a ton today in this call with you guys. And that's huge, huge to walk away. Mark, some of this research I wasn't even aware of. And it's, you know.
+
+Mark (27:39.371)
+Yeah.
+
+Jason Mlicki (27:59.35)
+I think you have to do as much of that as you can.
+
+Mark (28:02.092)
+Well, you made a great point there too, Jason. And just last week, I mean, this is a perfect corporate example of what you just said. I don't know if you guys caught it in the Wall Street Journal where Moderna now merged their IT and HR departments under one leader. Interesting story there.
+
+Anthony Matejczyk (28:13.174)
+gosh, yeah.
+
+Anthony Matejczyk (28:17.768)
+Yes. Yep. Yep.
+
+Yeah, they're a company that explicitly, before many, made a decision to make AI essentially core to their operating model. And they actually say, are a technology company that happens to make society altering and saving drugs. they're probably a couple steps ahead of most, but making a move like that, I think, is indicative of...
+
+the reality that things are moving quickly. so these ideas that we're talking about here regarding the things that leaders need to put into place so that they set their organization up to win. These ideas you talked about, Mark, are sort of leaving time for critical thinking and for open-ended thinking, being willing to iterate and try new ideas. Obviously, I think they're great ideas.
+
+I want to maybe wrap up our discussion by asking the following question. How likely do you think it is that we will see corporate leaders, company leaders, whether they be startups or more blue chip companies, incorporating these ideas into how they operate? Are you pessimistic about it? Are they going to wait too long or are going to move quickly?
+
+Jason, I'll start with you.
+
+Jason Mlicki (29:55.618)
+I'm 100 % optimistic and I'm big believer in kind of just capitalism in general. the example I always give is when fracking became a thing in America, right? All of sudden you could fracture oil underneath the surface. We managed to commoditize that in like three years. So once I think companies figure out that this is the mandate going forward, they will move faster than you can possibly imagine to figure out how to do it.
+
+and do it really well, or they risk obsolescence and they know that. And the ones that don't make the pivot and don't survive. the Microsoft report is kind of like a, it's a five red fire signal alarm or something. I can't think of the right words, right? But it's like, if you read that, you didn't at the end of it go, holy cow, we have got to make massive changes in everything we do. I don't, you need to retire. I mean, like, cause it is.
+
+Anthony Matejczyk (30:37.864)
+Yes. Yeah.
+
+Yeah.
+
+Jason Mlicki (30:48.462)
+It is a five alarm fire that you need to react to right now and my gut is that leaders will figure that out or they're gonna fail so Mark you think I'm crazy
+
+Anthony Matejczyk (30:57.896)
+Yeah. Mark, what do you think? Yeah.
+
+Mark (31:01.452)
+Yeah, no, I, no, I, I agree completely. I mean, they have to do or they'll be left behind. Right. And I think for some companies and some industries, if they haven't begun to consider and adopt this, it's already too late. Um, you know, but one of the interesting things that I see in some of the companies we work with is, um, you know, what you might call this, this diffusion of innovation as a diffusion of innovation.
+
+theory, but all it means is that there's such a wide variety in understanding and adoption levels across companies, but even within companies, right? We'll meet with some companies and everybody is, you know, experimenting with Gen. AI and you get some of the scale, starting to scale across departments. And then you have senior, a couple of senior leaders who are like, they're risk adverse. I don't know what they're doing every day. They're spending time doing something. I'm very skeptical.
+
+What about data privacy and protection? And so oftentimes we see some of the roadblocks at the very top. That's a real dangerous thing. But the point is I think just the spread and understanding and adoption and comfort level, companies really need to overcome first. Because if you don't have everybody on board, then you're not going to be successful in doing this.
+
+Mark (32:25.676)
+Because face it, mean, the three of us are in this all the time. We read about it and we're optimistic about it. But there's a lot of people out there who have never been on ChatGBT.
+
+Jason Mlicki (32:38.605)
+Yeah. I haven't. Well, that's a fair point. You one the things I talk a lot about in our work is just this idea that that search is dead, right? Traditional search as we know it has gone the way of the dodo. Um, and it's easy for me to say that there's tons of evidence pointing to up, but that doesn't mean there aren't hundreds of millions of billions of daily users on traditional Google search using it all the time who've never used any type of AI experience. They've, you know, beyond whatever Google Gemini offers them. Um, but.
+
+It's just a matter of time, right? Just a matter of time. Yeah.
+
+Mark (33:09.494)
+Yeah, just in that time. It's going so fast too. Yeah, absolutely.
+
+Anthony Matejczyk (33:14.43)
+Yeah,  All right guys. I want to thank you all really I want to thank both I Want to thank both of you for your help today and your insights I also learned a lot from you and with that I'm gonna say thank you and have a great rest of your day All right, so I'm gonna stop you guys mind if I You guys mind if I rerecord the beginning part again because I was so brutal And just guys look at me. Okay, I'm gonna try it one more
+
+Jason Mlicki (33:31.094)
+Thank you.
+
+Mark (33:31.884)
+Thank you.
+
+Jason Mlicki (33:40.654)
+Right? Beautiful.
+
+Anthony Matejczyk (33:44.058)
+it at the right speed and then I'll just edit it as we go.
+
+Jason Mlicki (33:49.292)
+Are you using a teleprompter right inside Riverside?
+
+Anthony Matejczyk (33:51.879)
+Yeah, I'm trying it and I can't get the damn speed right. That's the problem. Yeah, I was like, I because yeah, it's what you do is you yeah, it has a script thing and then you can change the speed. It's a little anyway, let me let me get a shot. Okay.
+
+Jason Mlicki (33:55.074)
+I've never tried it. was just curious.
+
+Anthony Matejczyk (34:16.828)
+Welcome to Irreplaceable, the podcast that explores the human traits that businesses need to win in the age of AI. Our topic for this episode will be none other than the human traits of curiosity, creativity, and critical thinking. I'd like now to introduce our two guests for this episode. Jason Malicki is principal of Rattleback, the marketing agency renowned for professional services firms.
+
+The marketing agency renowned for helping professional services firms turn bold ideas into measurable growth. For more than two decades, Jason has advised leadership teams on how to sharpen their value propositions, build rigorous thought leadership programs, and translate strategy into demand generating content. Jason hosts the popular Rattle and Pedal podcast.
+
+Dr. Mark Morrone is director of global insights at Harvard Business Publishing. Dr. Mark Morrone, yeah, guys.
+
+Anthony Matejczyk (35:23.784)
+Dr. Mark Morrone is director of Global Insights at Harvard Business Publishing's Corporate Learning, just rebranded this week as Harvard Business Impact, where Mark is responsible for developing research-based thought leadership to support clients globally. For over 20 years, he's been in the training and performance improvement industry researching, writing, and speaking about workplace issues. Mark's published numerous articles and white papers on leadership, corporate culture, and employee engagement, and co-authored two books on sales strategy.
+

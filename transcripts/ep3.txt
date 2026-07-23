@@ -1,0 +1,473 @@
+Anthony Matejczyk (00:01)
+Hello and welcome to Irreplaceable, the podcast that focuses on the human traits that organizations need to win in the age of AI. In today's topic, we're going to focus on emotional intelligence and empathy, two areas that my esteemed guests here are experts in. So I'd like to first start with my first guest, Cindy Roda for introduction and then Jamie Wasley. So Cindy, fire away.
+
+Cindy Rota (00:27)
+Sure, thanks Tony. I'm really excited to be here with both of you. So when I think about my career, I think about it in three phases. One, just the being the architect and being behind the scenes, building strategies. I was at Vanguard for over 30 years and in that time, I was an HR leader and a business leader where I led enterprise-wide talent strategies and transformations, leadership development and organizational development work.
+
+Cindy Rota (00:55)
+I saw firsthand where great leadership just isn't about making smart decisions, it's truly about inspiring and genuinely.
+
+Cindy Rota (01:03)
+and caring about your people. In my second phase, I really just emerged as this trusted advisor where I was the person that senior leaders would reach out to. In fact, funny, they called me MacGyver and the Swiss Army Knife because I was the one that they would call when things were unclear, where there was chaos and they weren't sure how to lead. So I was there to help them to navigate those complexities as well as to help them with their leadership and showing up with clarity, confidence, and empathy.
+
+Cindy Rota (01:33)
+And then finally, here I am in my coaching practice and I do consider myself the executive ally now. As an executive coach and HR consultant, I enable leaders to be more present, to deepen their emotional intelligence, and lead in ways that builds trust and confidence with their teams. Especially in this era with AI and technology just advancing, it's more important than ever that we
+
+Cindy Rota (02:03)
+human-centered leadership and that is really the competitive edge that moves people and their performance forward.
+
+Anthony Matejczyk (02:11)
+Thank you, Cindy. Glad you're with us. Jamie Wasley.
+
+Cindy Rota (02:13)
+Thank you.
+
+Jamie Wasley (02:15)
+Tony, thanks for having me today. I really appreciate it. It's great to be here with you and Cindy. Yes, so I'm an HR leader at Chewy, one of the nation's largest online pet retailers. I work out of our Boston office and I support our product teams, our product and retail teams. I've had a lot of experience in my career as well, working with technology leaders, specifically engineering teams.
+
+Jamie Wasley (02:44)
+helping them scale their organizations, make sure that they're thinking thoughtfully around their org designs and their culture. Previous to this, I was at HubSpot, which is an e-commerce marketing software organization. And I've also had some experience as well working in biotechnology too. I kind of came up the HRBP track. You know, I really enjoy the HRBP world because every day looks...
+
+Jamie Wasley (03:13)
+Totally different, you know. One day you're working on a three-year talent strategy, the next day you're firefighting, you're working on employee relations cases that are sticky, the next day, you know, I'm looking at the return to office strategy for our teams. You know, but one of the reasons I got into HR is because, you know, I think that...
+
+Jamie Wasley (03:42)
+Culture is super important. think that having a really amazing, engaging, and people-centric culture is super important for our businesses. And I want to help our leaders enable great teams and make sure that the workplace is a place where team members can thrive and enjoy their work.
+
+Jamie Wasley (04:08)
+and have a great time while building a great product and driving sales and revenue for the organization. so I'm really excited to be here and passionate about this topic as well.
+
+Anthony Matejczyk (04:21)
+Great, great. Thanks, Jamie. Great to have you here. So the first question, I guess, for both of you is, you know, I think you, I've witnessed both of you as folks who practice high emotional intelligence, high EQ, and you're empathetic in your work.
+
+Anthony Matejczyk (04:42)
+tell me the reasons why it's so important to have these traits demonstrated in the workplace for a business to win. Bonus question is if you can tell me an example of sort of when you realize this or even an example of how you're seeing it in your work currently. So, Jamie, I'll start with you on this one.
+
+Jamie Wasley (05:09)
+Yeah, thanks Tony. Oh my goodness, it's such a great topic and it's so important. I think having emotional intelligence and a high EQ is critical, I think first and foremost for the leaders in an organization. I see our leaders as gatekeepers. They kind of own the culture and drive the culture.
+
+Jamie Wasley (05:38)
+they create high performing teams. And I've seen conversations go south and I've seen that create engagement issues, employee morale issues. I've seen ER cases pop up when a leader is not using a high level of judgment and EQ. I think in particular with
+
+Jamie Wasley (06:08)
+AI is we're really trying to use AI to help us speed up repeatable tasks and drive better project planning and help us analyze data easier. But I think EQ and emotional intelligence is really important when I think about leaders having development conversations with their team.
+
+Jamie Wasley (06:35)
+especially when a leader is looking to develop somebody into a higher potential team member or looking to grow that leader into a more senior level leader in that organization. They need to think about, know, what are the interests of that team member? How does that team member react and think in different situations? That leader needs to be attuned to what's going on in that person's life, right? They need to understand
+
+Jamie Wasley (07:05)
+what's happening and where that person's career interests lie. I've seen cases where leaders need to give tough feedback too. There may be something in the way of a team member continuing to develop. leaders need to be able to approach that conversation with a lot of empathy and a lot of support, but also clarity. Like they need to bring a clear message in terms of like, are those?
+
+Jamie Wasley (07:34)
+that team members development areas, like what are their gaps? What do they need to do to succeed in their role? And they need to be very clear on that message. You know, I've also seen examples where, you know, I'm dealing with a reorganization, for example, and what comes into play is leaders need to be thoughtful around their communication plans.
+
+Jamie Wasley (08:02)
+You know, who do we need to talk to first to make sure folks are not gonna be surprised by the reorganization that's coming? They need to, you know, make sure that they're having team meetings right after that reorganization's announced and give team members an opportunity to share their feedback, to voice opinions.
+
+Jamie Wasley (08:30)
+to ask questions, to make sure that that clarity is given when a big change is happening in an organization. And so I think those are just a few examples of where EQ, emotional intelligence comes in and really the human aspect that we need to have to drive effective leadership and engaging organizations is you've got to have that skillset.
+
+Anthony Matejczyk (08:58)
+Yeah, thank you, Jamie. Cindy, anything you'd like to add there?
+
+Cindy Rota (09:02)
+Yeah, I agree with Jamie and I, you lot of the things that he said resonate with me, especially the large scale transformations. I think that a lot of times people are used to business as usual, you know, doing whatever they do, whether it's striking the nav or making sure IT support is there, whatever the case might be. But when, you know, we're in a fast moving environment and when the change is all around us, we really need to lean in hard on our EQ and sort of that human element of who we are as
+
+Cindy Rota (09:32)
+leaders. know, because I think with technology and AI shaping the future, it's more important because we're becoming less personal, we're becoming less connected, we're becoming less attached to each other as humans. So it's really important for leaders to model this as best as they can.
+
+Cindy Rota (09:52)
+lead by example in those tough moments and showing sort of that empathy, that humility, and being willing to listen and be vulnerable in those moments because that's where trust comes from and that's where people will follow you into the fire when they know that you will do the right thing, you have their backs, and that they can trust you.
+
+Cindy Rota (10:12)
+You know, I think in this day and age, we worry so much about technology and we're getting a bit disconnected from each other. This is the time more than ever that we need to lean in. When I think about EQ, Tony, you I've had this conversation before. I just see this gate and a key and you unlock this gate. And once the door is open, there's just so much more potential when people are really tapped into their emotional intelligence, right? Because working with others, understanding others,
+
+Cindy Rota (10:42)
+enabling others is so much easier when you understand how people perceive you and receive you. But then also you can help enable others to be their best as well by filling in the gaps, helping to bring them along as well. So I would say where people might be thinking AI and technology and so forth is so important and you know.
+
+Cindy Rota (11:05)
+we're changing, I think this is the moment, the critical moment for leaders and organizations to really lean into emotional intelligence as well as
+
+Anthony Matejczyk (11:16)
+Thanks, Cindy. And I'm curious, have you seen this done well in the organizations where you've worked?
+
+Cindy Rota (11:26)
+I actually have. I've seen it not done well to the worst degree and I've seen it done really, really well to the best degree.
+
+Anthony Matejczyk (11:32)
+Right, right. I was focusing on those exceptions actually. Yeah.
+
+Cindy Rota (11:39)
+Well, you know, everything's on a pendulum, right? It swings one way and swings to the other way. But what I would say is when I saw it done well, it was something I just said about just being very like humility, like being honest, being transparent, telling people what you know, what you don't know.
+
+Jamie Wasley (11:43)
+Yeah.
+
+Cindy Rota (11:56)
+telling people where you're not feeling comfortable or where you're a little bit trepidatious about something happening. Because I think we look to leaders to have all the answers and we take the tone from our leaders. So if a leader might say, listen, you know what, I don't know everything and I'm figuring this out as we go along, but I commit to being upfront and transparent with all of you. And also I'm here to support you in any way possible. We can talk about it, I have tools and resources
+
+Cindy Rota (12:26)
+that we can use so that we can sort of get through it. This one leader I had, that's really what he embodied every day. He was just honest and upfront and transparent and he always had our backs no matter what. And even if it was a moment where we were being very vulnerable and we were saying, my gosh, I'm scared, I'm worried, or I feel like I'm not gonna be the top of my game or I'll make a mistake, he gave us a safe space to be able to figure these things out and eventually grow and be what we needed to be in that moment.
+
+Cindy Rota (12:56)
+of change.
+
+Anthony Matejczyk (12:58)
+Jamie.
+
+Jamie Wasley (13:00)
+It's such a good topic and I feel like my brain goes in like a million different directions. know, I'm thinking a lot about, Chewy has been on a journey to return to office and we believe in a hybrid culture to enable flexibility, but there's a really strong connection that I've started to notice. I would say over the last year of
+
+Anthony Matejczyk (13:05)
+Yeah.
+
+Cindy Rota (13:05)
+Mm-hmm. Mm-hmm.
+
+Jamie Wasley (13:28)
+people being in the office, really getting to know one another, having fun, doing those coffee chats again. We're doing a lot of on-site planning. I think that visibility is important. I think when leaders get to know their teams as well in a way that
+
+Anthony Matejczyk (13:33)
+Mmm, yeah, yeah.
+
+Jamie Wasley (13:57)
+You know, they know about a person's career interests, but they also know a little bit about the person too, outside of work. You know, doing things around the holidays, doing things on birthdays and sending notes out to their team members really shows that the leader is engaged in the team member and they're taking care of that team member. You know, I think...
+
+Jamie Wasley (14:26)
+You know, I think also, what else? think, you know, when we don't see this happen very well, you know, there can be tension in an organization and it can really impact ultimately, you know, a leader's engagement score, you know, how the leader is doing their talent planning in their organization, what is like the retention.
+
+Anthony Matejczyk (14:41)
+Yeah.
+
+Jamie Wasley (14:55)
+You know, their org, are they keeping the talent that they need? Are they building a bench strength in their organization? People wanna work for leaders who they like and who they trust. And I think that you build that likeability and that honesty through the truthfulness and good communication and good collaboration with your teams.
+
+Anthony Matejczyk (15:16)
+Yeah, know, Jamie, I in Sydney, I think about a quote, a guy named Leon Panetta, who was in government for years. And, you know, this isn't anything special, but he said, you know, never let him see a sweat. That was one of his quotes. And you've heard that among other things. He had a lot of really interesting say. But I think about emotional intelligence and the ability to show empathy. And you kind of have to thread the needle between, you know, being a leader that is confident.
+
+Anthony Matejczyk (15:44)
+about the direction you're taking, but also willing to share when they don't have all the answers or being willing to reach out and say, hey, there are times when I'm myself insecure about things. And I think, I'm curious, do you think that's a hard thing for leaders and organizations to kind of navigate? Or do you feel like that you're seeing more leaders saying, look, I know in order for me to show up,
+
+Anthony Matejczyk (16:08)
+empathetic in this new world, I have to be willing to say, I don't know where AI is taking this organization, or I don't know, in fact, you know, whether your jobs will change over time. Curious about your thoughts on that.
+
+Jamie Wasley (16:23)
+think it's hard when leaders aren't maybe bought in to the decision or the idea or the new direction that we're heading in. You know, because leaders almost have to kind of fake it a little bit and sometimes you can see through that inauthenticity. But I think when the leader feels that they can be brought into the decision that
+
+Anthony Matejczyk (16:31)
+Yeah.
+
+Jamie Wasley (16:51)
+that is happening or what we're being asked to do as an organization, we're being asked to adopt AI. Well, how does that like look for my team? Are there ways that my team can get involved in the AI adoption? Can we start testing some tools out? Are there ways that I can bring my team in to join an innovation lab so like I can practice and figure out how to learn how to build a custom GPT myself?
+
+Jamie Wasley (17:21)
+You know, are there, are there lunch and learns that we can do, you know, to, to get the teams feeling a little bit more comfortable with a topic like AI. so I think, I think when a, when a leader or, or leaders feel as though they're being brought along with the decision-making process of the organization, they can ultimately get behind that decision and communicate it, you know, out effectively. and, and so I think that's where I kind of come back to.
+
+Anthony Matejczyk (17:48)
+Yeah.
+
+Jamie Wasley (17:50)
+Like, do we have really good kind of comms plans and good communications plans to ensure that the leaders who need to be brought into that feel like they're not being caught off guard and they have a hand in the planning. Now, that doesn't mean we can allow everybody to be part of the decision-making process of whatever direction that we're heading in because we'll never be able to move forward in that reorganization or that new strategy we're trying to build.
+
+Jamie Wasley (18:20)
+But it's important that I think all the voices are being heard, then we commit, right? We commit to the decision and we move forward.
+
+Cindy Rota (18:30)
+Yeah, what I would add is, you know, once the leaders bought in and they're behind it, you know, it's important to sort of help translate what's changing, what's not changing and sort of the expectations for the people. Because I think with AI, while it might take some of the repeatable tasks away, you know, you can certainly help the team to grow into this, hey, now we're going to be able to spend time on higher level.
+
+Cindy Rota (18:59)
+that we really need your experience and your brain power, you know, behind these things. So it's really just sort of a paradigm shift for them and helping them understand, you know, what is AI taking off the table and what's the benefit to them and how can they operate at a higher level and where does that open up growth opportunities for them as well. But I agree with you, Jamie, if the leader isn't bought in, if they don't have what they need to move forward and truly, you know, lead the team through a change effort,
+
+Cindy Rota (19:29)
+that goes back to EQ, right? If they don't have what they need, they're not going to be able to do it. People are going to smell that from far away and they're gonna know that the leader is not being authentic, right? So.
+
+Cindy Rota (19:44)
+the leader needs to be vulnerable and also admit when they need help and when they don't understand and when they're uncomfortable and get what they need, whether it's through their leaders, through peers, through a coach, whatever the case may be, then that helps them to show up the way they need and support their team in the way that they need.
+
+Anthony Matejczyk (20:02)
+Thanks, Cindy. So, you know, I've seen both of you help develop leaders, you know, as co, know, whether formally or informally as coaches or as, you know, mentoring them through difficult transformations, et cetera. And I'm wondering about the possibility of whether EQ, emotional intelligence, or even empathy, are these human traits or capabilities that can be, call it developed?
+
+Anthony Matejczyk (20:32)
+in leaders. Or is it the case like you either have it or you don't.
+
+Jamie Wasley (20:37)
+I'll take a shot at that one. So I think it can be developed. I think there is an expectation of our leadership competencies or frameworks that most organizations have where we would expect there to be a certain level of EQ, empathy.
+
+Jamie Wasley (21:04)
+you know, team building skill set, you know, you know, and, but I think you need to have some foundation, to, be able to build off of that, you know, so I, I will say that, but I do think it can be, can be learned and practiced. And I've seen leaders get better at developing a stronger level of EQ, humility,
+
+Jamie Wasley (21:34)
+personality, emotional intelligence. And you know, the way that we traditionally do that is through people like myself who are working with the leader to help them navigate around corners, see the forest through the trees, make sure that they are not stepping in a big puddle that's coming their way. You know, but...
+
+Anthony Matejczyk (21:44)
+Yeah. Yeah.
+
+Jamie Wasley (22:01)
+We also do a lot of different leadership development trainings and initiatives for our team. So every quarter we have leaders fly down to our headquarters at Chewy and Plantation and they participate in a six to eight week intensive course where there's multiple topics within that but.
+
+Jamie Wasley (22:27)
+One core topic is emotional intelligence and leading with empathy. And so the leaders spend a good amount of time focused on that and they do case studies and they practice with other leaders who are their peers. And actually where I've seen a lot of the magic and leaders make a lot of progress in that is by testing and doing case studies and really getting into it with other leaders and learning from other.
+
+Jamie Wasley (22:54)
+other leaders and seeing what works well, what doesn't. And then a lot of times we'll have facilitators, which will point out like areas of opportunity for those leaders kind of live in the room. And so that's kind of fun. I found that kind of the, I don't know, the older school traditional kind of watching a video, like doing courses online through like an LMS, like that, that isn't as effective.
+
+Anthony Matejczyk (23:18)
+Interesting.
+
+Jamie Wasley (23:18)
+in terms of like upskilling the leader in EQ and emotional intelligence and humility, I've seen it more when you do it in practice. And so, I don't know, all to say that I think you need to have some foundation of it, but I do think it can be developed. That's what I think.
+
+Anthony Matejczyk (23:29)
+Yeah.
+
+Anthony Matejczyk (23:38)
+Yeah, yeah. But it sounds like at Chewy, there's an intentional focus on leaders muscle building those capabilities in order to become the leaders that Chewy needs them to be. And you're doing simulations and you're practice and you're giving feedback in the moment in kind of a safe setting, if you will.
+
+Jamie Wasley (24:05)
+Yeah, and we weave it throughout our leadership competency, our performance management systems and processes and like our talent review seasons. so leaders are also being held accountable to demonstrating those behaviors and it's impacting things like succession planning, compensation, performance management. So you have to be able to...
+
+Jamie Wasley (24:31)
+demonstrate some level of those capabilities to be a successful leader at Chewy.
+
+Anthony Matejczyk (24:37)
+Thanks, Jamie. Cindy, any thoughts you want to
+
+Cindy Rota (24:41)
+I agree with so many things that Jamie said and it was just music to my ears to hear what Chewie does in terms of emotional intelligence. I just think that we don't always value that and we don't teach people and it is teachable. I agree with you 100%. It's not a fixed trait. It's something that can be learned. The sad part is not everyone has a foundation and those folks are a bit harder to work with but it's still doable, right? It takes a little bit more time and more effort but I think you can certainly get people there. I think when you can
+
+Cindy Rota (25:11)
+give someone the whiff of what's in it for me and you really illustrate that then it connects with people because I was used to dealing with
+
+Cindy Rota (25:22)
+executives in the financial services world and many of them were really good at the technical aspect of what they did, but they really had a blind spot when it came to EQ. And I really had to sit with them and play things back for them and show them the whiff of one for them to lean in and do something different, but to show the cause and effect, right? If I do this, this is what I will get. And it was wonderful to see that after some resistance, I'm not going to lie,
+
+Cindy Rota (25:51)
+that they realized the benefit to everyone. They were more confident, their team was more confident in following them, coming to them, asking them, whatever the case may be through a change, through an initiative, whatever the case may be. So giving leaders sometimes that private space to work things out, figure things out, try new techniques, fail in a safe environment, and then finally show up with that confidence so that they can lead with a higher EQ than when we started together.
+
+Cindy Rota (26:21)
+It's really a wonderful thing to see. I've been working with some gentlemen.
+
+Cindy Rota (26:25)
+in the insurance industry and they started with DISC. We've done a number of different assessments and we've done a number of different sessions, one-on-one coaching, pod coaching, and it's just amazing to see how they've just grabbed onto it and they use that terminology and they use that as a way to explain how I used to be this way, now I'm this way. I see the value of it and this is how I lead now. So it's really great to see.
+
+Jamie Wasley (26:53)
+Yeah, I just wanted to add, Cindy, I think you brought up a really good point around
+
+Jamie Wasley (26:58)
+allowing teams to try and to fail as well. I think that's actually an operating principle that I've seen at our organization and others and giving folks the space to try and to fail and to learn and to grow from that. And I think that that creates a culture of psychological safety for
+
+Jamie Wasley (27:28)
+the team as well when they see a leader have an example of that or a team have an example of something that they tried and it just didn't work but we moved forward and you're not gonna be reprimanded or fired for that mistake because ultimately what we're
+
+Jamie Wasley (27:49)
+What we're trying to do by enabling a culture like that is so we can have innovation and we can have people bring new ideas forward and they can feel comfortable sharing a new idea or a new topic that they have in a team meeting. that's a cool concept. I'm glad that you brought that up because that's something we're really trying to focus on in the work that.
+
+Jamie Wasley (28:13)
+me and my teams are doing right now. Sometimes it has a little bit of a misconception. You need to be clear about what trying and failing means, but I'm glad you brought that up.
+
+Anthony Matejczyk (28:26)
+you both. That's two great examples. you know, I think also about a point we referenced earlier that, you know, with with generative eyes capabilities to take on some more of the call it potentially routine tasks in organizations, it has the potential to leave room for call it other things in your role. And I'm curious to get your thoughts about whether the
+
+Anthony Matejczyk (28:56)
+existence of AI in organizations, whether it's performing sort of typical sort of query tasks, but also the agent type work and you know this, know, chat, chat bots, etc. Could AI actually help augment or help to support the growth of EQ and or empathy in an organization? Does that question even make sense?
+
+Cindy Rota (29:25)
+So I think...
+
+Cindy Rota (29:27)
+you know, as AI becomes more and more popular and more part of what we do every day, I think the important thing to remember is it still just gives you data, it still gives you trends, but you still need the human to make sense of it. You need the human, the leader to give the message, to give the support, to provide the direction, make heads and tails of what's the next move that we need to make. So you never can take the human element out of it because, you know, there's only so much around empathy
+
+Cindy Rota (29:57)
+that AI can do, right? You need the human to really bring that to light. So I think it's, we use it for what it's important for, giving us the information that we need, but we as humans need to figure out what we do with that information, what it means for our teams and our people, and, you know, engage them in that and figure out what the plan is to move forward.
+
+Jamie Wasley (30:23)
+Yeah, I think about a bunch of stuff on this topic. I mean, I think what we're trying to have AI do is make our repeatable processes faster so we can focus on the more strategic value added work of our team. But yeah, I mean, I'm just thinking about a couple of examples around where I've seen it being used. one is...
+
+Jamie Wasley (30:48)
+We started to use it in our employee engagement surveys where the analysis is helping us speed up where we need to focus our time and pinpointing areas where leaders may want to have those follow-up conversations with their team. And I think in order to do that, they want to have...
+
+Jamie Wasley (31:11)
+They want to focus their attention and a lot of their value is in those follow-up conversations with the team. And making sure the team's on board with their survey results and talking about what we're going to do to action plan and act on those results. Another thing we're kind of looking at right now is in our promotions processes and our talent review processes. Everyone knows that those processes are
+
+Jamie Wasley (31:41)
+can be long and arduous, especially for like super busy executives and leaders. We're trying to use AI to speed up and provide more support to do those things. It doesn't.
+
+Jamie Wasley (31:58)
+It doesn't take out the element of the judgment the leader needs to have. They need to, you know, make sure that they're, making still thoughtful, like performance and talent decisions, and they're making good promotion decisions on their, on their team members. But I think we're trying to give them, well, with AI, AI is trying to give them a way to synthesize the data, help them with their writing so they can focus on, know, what's really important in their organizations and driving the results.
+
+Jamie Wasley (32:28)
+for their teams. So it's been really fun actually to watch how a lot of these different processes that HR business partner teams do evolve. It's been really cool.
+
+Anthony Matejczyk (32:43)
+So it sounds like what you're seeing in a typical talent review process, things that would take a lot of the bandwidth of a leader and you to partner to create.
+
+Anthony Matejczyk (32:54)
+you know, review or nine box, some of these things are being automated in a way or being leveraged AI to make them get them to a certain level. So you're able to get more time for these these, you know, impactful, empathetic conversations where you're able to demonstrate and even, you know, coach leaders on showing up in a way that allows them to do the things you mentioned, you know, help with attrition, help with growth, right, help with engagement. Am I thinking about that right?
+
+Jamie Wasley (33:25)
+Absolutely, absolutely. Like it's helping us get some of that work that a lot of our leaders don't wanna do either. Getting that to be done faster and then what our big thing is at Chewy is the talent calibration. So that's getting everyone into the room. I'm actually getting ready to do them in a couple of weeks here. And I see that to be the strategic value added.
+
+Jamie Wasley (33:54)
+conversation and work where we can talk about our leaders performance. We can talk about what's your feedback on this leader? What are their development areas that they need to work on?
+
+Jamie Wasley (34:08)
+you know, do other leaders potentially have another opportunity to slot that leader into what would be the next steps in folks careers during those conversations? And that's where I see a lot of the value being added. it, know, AI is just helping kind of speed up that prep work to be able to have a successful calibration and get to that discussion sooner.
+
+Anthony Matejczyk (34:32)
+Focus on the high leverage pieces of that of that process. Yeah interesting, you know, just listening to you both it's it's My the thinking I have is evolved because it's you know, I you think of Well, you know having high EQ and having an empathetic leader They're you know, would argue. those are just nice to have, you know, you just need to drive results but I think what I'm hearing more is in the world we live in where
+
+Anthony Matejczyk (35:01)
+There's so much uncertainty for people in the workplace. The ability to retain your talent. You don't really have a choice. I mean, you have to sort of show up in that manner or else people are, your best people are gonna leave. What are your thoughts on that?
+
+Cindy Rota (35:17)
+I really think that EQ is a business imperative. It's a superpower. It's something that people really need to develop to be an effective leader, to be an effective...
+
+Cindy Rota (35:30)
+you know, professional, if you will, because it just really helps us to connect better with each other, to understand each other better, and just frankly leverage the best in each of us, you know, our talents and so forth. You know, we talk a lot about engagement here, right? So if we have a full picture of people and their abilities and, you know, we have a sense of ourselves, we can just really unlock a lot of potential around us through EQ.
+
+Cindy Rota (36:00)
+So I think again, you we can't discount the fact that AI is wonderful and it helps us to make our lives easier, but it never will take away the human element and the importance of that. So I think it's just always balancing both of those elements and making sure that, you know, we're not shirking our responsibilities because of technology, because of AI.
+
+Anthony Matejczyk (36:27)
+So last question I have is directionally, are you optimistic or are you pessimistic or a little bit of both about how you're seeing your partners in the business, the people you coach, the people you work with?
+
+Anthony Matejczyk (36:46)
+in their focus on developing their EQ, developing their empathy skills. And with AI, do you think that's going to make it harder for them to do that or easier for them to do that? So how you feeling is my question.
+
+Jamie Wasley (37:04)
+Let's see, I would say that I'm optimistic about the role that, you know, leaders are playing and driving EQ and emotional intelligence and great cultures. I think it continues to be a super important part of organizations and building the best place you want to work at. You know, like you said,
+
+Jamie Wasley (37:32)
+we need to retain talent and we need to keep the best talent in our organization. I think the way that you do that is by having really great leaders who are displaying those qualities and those capabilities. I don't know how AI is going to impact if we're still gonna have the same level of focus on those qualities. I think...
+
+Jamie Wasley (38:00)
+maybe we've already seen a little bit of those qualities become, you know, maybe less valuable as we're all kind of working online and remotely and through text messages and, you know, Slack and all those things. But on the other hand, you know, a lot of organizations are doing back to office and a lot of organizations are getting back in person. And I guess that makes me
+
+Jamie Wasley (38:29)
+I'm confident that there's still that importance of the human element and that connection that we, I think we all thrive on too. Like we all kind of need the connection to others. And I think in person helps us do that. I'm a big proponent of hybrid work and remote work, but I've just seen kind of that magic a little bit come.
+
+Jamie Wasley (38:57)
+a little bit more alive over the last, I think, kind of year or two, like post-COVID. And I think if you have EQ, you can continue to kind of work on that skill through that process.
+
+Cindy Rota (39:15)
+I mean, I think we don't have a crystal ball and I think sometimes you deal with the pendulum that swings to one end and swings the other. think it always normalizes at some point. And I think we're probably getting to that point that you were describing, Jamie, where we're kind of getting to that good sweet spot where people are reconnecting, they're valuing the human connection and so forth. But I do think that, you know, this is never going to go away. If you want to be an effective leader, you have to work on your EQ because
+
+Cindy Rota (39:45)
+it really helps your team to feel seen, heard, and valued. And if you don't pick up on those cues and you don't understand people and connect with them appropriately, you're never going to be able to do those things. And it will affect the bottom line in so many different ways, whether it's productivity or whether it's retention, whatever the case may be. So I do think that...
+
+Cindy Rota (40:08)
+Nothing's easy, right? At first, we don't have all the answers, but I think we will figure it out. And I think what's great is we're all coming back together. And I think, you know, whether it's a hybrid or it's back in the office or, you know, just people connecting in general and, hey, I'd rather network with you in person. Let's meet for coffee. I don't want to be on Zoom. It's, I think people are getting tired of looking at screens and everything being, feeling artificial. So I do think that people are getting a good mix of those things so that they can continue
+
+Anthony Matejczyk (40:30)
+you
+
+Cindy Rota (40:38)
+to stay connected.
+
+Anthony Matejczyk (40:40)
+You know, I'm just thinking another sort of final takeaway, and you could tell me if I'm wrong here, but one of the things I just learned from our conversation was in a way, when folks think about back to office, many perceive it as sort of a disciplinary move, right, or a move intended to increase productivity or to ensure that folks are working when they say they're working. But what I'm also hearing is a little bit of an element of when people are together,
+
+Anthony Matejczyk (41:11)
+for some period of time in the work week, it allows them to develop and perhaps unlock some of that empathy or some of that EQ by virtue of the fact, to your point, Cindy, they're not on a screen and you're easier, more easily to interpret people's body language, right? So in a way, it's more of a bet when you're together, and I'm not advocating for back to work, it's just an observation.
+
+Anthony Matejczyk (41:38)
+you're more able to sort of practice, similar to what you talked about, Jamie, what you have doing with your leaders. Is that cookie talk or is?
+
+Jamie Wasley (41:47)
+I agree. think if we don't practice, right, we're not going to continue to develop our social skills. I don't know, like for me, I I don't know. I feel like I did get a little isolated in the last couple of years, like over COVID. And I feel like my social skills were a little bit rusty and...
+
+Anthony Matejczyk (41:52)
+Yeah, yeah.
+
+Jamie Wasley (42:12)
+I don't know, I think a lot of us had a little anxiety about like going back into the office, because we weren't kind of sure like how it would be and like who were my coworkers that I never met in person. You know, was it going to be awkward? And, you know, I've just seen people kind of come out of their shells a little bit more, like as they've kind of done some more time in the office. And we've started to...
+
+Jamie Wasley (42:41)
+kind of see that buzz in the office happening. You know, we do lunches and things like that and we have a lot of different like team building activities and you know, I think a lot of our employees were like, oh, this is like, you know, this is a mandate to get back together. But, you know, I think the larger kind of picture there is like the relationship piece and like, you know, you're actually kind of having some fun, right? When you go to the office and you're enjoying yourself and you're
+
+Jamie Wasley (43:11)
+you're getting to have these side conversations and chat. I've also seen problems begun to be solved faster too. And conflict actually be solved faster too, like in the office, because you can just pop over to somebody's desk and ask them a question. And I've seen just myself be able to collaborate with others just a little bit easier and also build some rapport with leaders who once...
+
+Anthony Matejczyk (43:23)
+Yeah.
+
+Jamie Wasley (43:37)
+It was a little bit difficult like over Zoom, like maybe just something wasn't kind of connecting there and we, for some reason, know, we've just been able to do a little bit better by having that in-person connection.
+
+Anthony Matejczyk (43:51)
+Yeah, it's so interesting here you say that Jamie and you know there's a lot of debate on obviously return to work and whether it's return to the office, pardon me, return to the office and you know there's academic Peter Capelli who says you know remote work has been very in some ways disastrous for certain people in the organization one of whom is new people.
+
+Anthony Matejczyk (44:16)
+So the question he asked is, how would you feel if you were a brand new employee in a company in Boston or New York and you were told, for the first six months, you can kind of just stay home? And the ability to flex those muscles, like you said, and in fact, develop those capabilities of learning to read people in the office, understanding the culture, developing empathy for the situations. His argument is just a lot harder. And I think about Cindy, what you do,
+
+Anthony Matejczyk (44:46)
+I'm familiar with the work that you've done with the leaders in insurance and that work by and large was face to face also. Am I right?
+
+Cindy Rota (44:56)
+No, actually it's been remote except for two or three in-person sessions over a year. So it's really tough. I mean, I was just with them in June in person for two days and we got so much more done and had so much more fun and connected. And I just feel like we just so much more productive. And then today I had a half day session with them and it just felt like the zoom drudgery. Like there's only so much you can do behind a screen. So I do, I agree with what Jamie was saying is just
+
+Cindy Rota (45:26)
+It's so important to make connections with people, make that time, make that investment, even if it costs a little money, even if you have to fly people in some places, because the value that you get from building those relationships and building that trust, it makes it so much easier. I think of, I don't know if you guys have seen the Venn diagram where it says work hard, play hard, and get stuff done.
+
+Cindy Rota (45:49)
+I think that we're just better able to do that when we're together and we build those relationships. We laugh together. We have funny jokes that we can tell and isms that we all have as a team. It just brings us together and we want to work hard on each other's behalf. We have each other's backs and just we want to make a difference.
+
+Anthony Matejczyk (46:09)
+So our time has gone quickly here, but you one thing I think about is the, the opposite end of the spectrum, which is, you know, we are seeing more roles becoming fully remote, right? All you have to do is look on LinkedIn or any job posting and so many more roles are remote or, you know, heavy on the remote hybrid on the scale. It's what, if you were to ask, if you were to be asked, if you were to be asked, what are some things that
+
+Cindy Rota (46:11)
+sure has.
+
+Anthony Matejczyk (46:39)
+HR leaders should be thinking about to help develop EQ and empathy when you're a fully remote worker. Any ideas, any thoughts or recommendations?
+
+Jamie Wasley (46:52)
+You know, I think based on our discussion, I think it makes it tougher. You know, it makes it tougher if you're fully remote. I think, you know, people have said to me, you know, they feel a little bit more disconnected like from the rest of the team if they are fully remote. I think what I've been seeing work is you have regular in-person opportunities. So you are flying people to the office regularly and there's...
+
+Anthony Matejczyk (46:56)
+Yeah.
+
+Anthony Matejczyk (47:19)
+Okay.
+
+Jamie Wasley (47:21)
+a commitment to do that from the team member. I think you're doing in-person onboarding as well. We've started to do that too. So even if you are remote, you start in-person so you can get some of those connections early on and you can get all your IT setup done and you can ask your benefits questions to a person live.
+
+Jamie Wasley (47:47)
+I think though leaders need to be thoughtful. I have leaders that have teams across the country and so they need to be thoughtful around like what are the times that they're hosting their team meetings? those times good for people on the East Coast and on the West Coast? You know, are they having time with their teams where, you know, maybe they're not just talking about business topics, but they're talking about, you know, what folks are doing on the weekend or like.
+
+Jamie Wasley (48:14)
+you know, do folks have questions about something that we're working on? The other thing I've seen work kind of well is...
+
+Jamie Wasley (48:23)
+You know, we've been thinking a lot about recognition too as a topic and I've been having my leaders start all their meetings with everyone kind of going around the room and recognizing a team member for something that they helped with or did that week that they appreciated. And I think it builds a little bit of the culture in that remote setting and you're kind of recognizing people that you may not get to see live and in person. And that seems to work a little bit.
+
+Jamie Wasley (48:53)
+But I think it's really tough, honestly. I think it's really tough to build a great EQ and culture if you're a fully remote person.
+
+Anthony Matejczyk (49:03)
+Thanks Cindy, any thoughts?
+
+Cindy Rota (49:06)
+I mean, I think that I just recently did some research and I would say about 50%, almost 50 % of the population is in some type of hybrid or fully remote work arrangement, which is crazy, right? So there's just really a lot of onus on us as leaders to make sure that we're keeping our teams engaged, we're engaged with them, we don't hide behind our screens and we don't kind of get into this meeting-itis cycle where, you know, it's just kind of log on, log off, log on, log off to all these calls that we're
+
+Cindy Rota (49:36)
+doing. So building in those things, you know all the things that Jamie just mentioned but you know went back when I had a team when I was at Vanguard, I just build in all of these different ways to stay connected whether it be you know Friday lunch where people can show up however they want. They can come in for 15 minutes and grab a bite say hi to everybody what's going on for the weekend.
+
+Cindy Rota (49:56)
+just different things I would put on our calendars to help us stay connected and there was no pressure for people to feel like, this is one more meeting I have to attend. So I think people attended it for that reason because they knew there wasn't any major requirement for them. If they wanted to show up, if they wanted to connect, they could. And Jamie, I agree with you, we would recognize birthdays and different things that were going on just so that people felt like they were people and not a worker, right? And that we were connected.
+
+Anthony Matejczyk (50:05)
+Yeah.
+
+Cindy Rota (50:26)
+with each other, we cared about each other. So I think the more that people feel that from us, I think that's where people are really engaged and want to be part of the mission, right? Want to be part of the team.
+
+Anthony Matejczyk (50:40)
+Well, I want to thank you both. This has been really an eye-opening conversation for me, new insights, different insights that I thought I would hear coming in, which is always fun for me. So I want to thank you both. Jamie and Cindy, it was a pleasure.
+
+Cindy Rota (50:59)
+Thank you so much, really appreciate it.
+
+Jamie Wasley (51:00)
+Thank you, Tony. It was great to be here. I really appreciate the time.

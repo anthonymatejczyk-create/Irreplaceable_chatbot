@@ -1,0 +1,304 @@
+Anthony Matejczyk (00:01.366)
+Welcome to irreplaceable with my guests today, Colin Wynde and Maureen Becker. So folks, before we get started with our discussion topic today of the important human traits for businesses to be successful in the age of AI, I'm wondering if you could give us a couple of words of introduction and I'll start with you Maureen.
+
+Maureen Becker (00:22.438)
+Thanks, Tony. I am Maureen Becker, SVP of HR at HealthMap Solutions. HealthMap is a population health management company specifically focused on working with people with chronic kidney disease. Our goal is to improve outcomes and reduce costs for people struggling with this illness.
+
+I've been in HR in the healthcare technology field for over 20 years now. So excited to talk with you and Colin today about some of the interesting themes we're seeing emerge in people and technology.
+
+Anthony Matejczyk (00:59.63)
+Thank you, Maureen. Delighted to have you here.
+
+Maureen Becker (01:02.492)
+Thank you.
+
+Anthony Matejczyk (01:04.12)
+Colin.
+
+Colin Wynd (01:05.585)
+Hey, thanks Tony. I'm Colin Wynd. I'm an SGP of Treasury Services at MasterCard. I run all of the technology for risk management, our basically treasury management and our customer funds movement for MasterCard. Previously I worked for the Clarence House and then before that for the Ferris Art Bank of New York. And basically the last 15 years I've been doing modernization. So digital transformation of
+
+of companies and organizations and including some machine learning and artificial intelligence starting all the way back at the Fed. So again, it'd be great to have a discussion about how some of these technologies impact teams and organizations. So back to you, Tony.
+
+Anthony Matejczyk (01:52.098)
+Yes. Thank you. Thank you, Colin. Yeah, so my first question regards, really, your enterprises. And I think about what Maureen, your business does, and you help lead, Colin, you've, well, you're obviously a master card. Information is mission critical to all of your stakeholders. And to me, what that goes to is the idea of trust, the idea that
+
+you know, in order for your businesses to be not just extremely successful, but going concerns, there needs to be that sort of human trust in what you do. And I'm curious to hear from you about what are some of the human capabilities, elements within your organizations that allow you to have, to have and maintain that trust with your, with your stakeholders. So,
+
+Con, if you don't mind, I'll start with you on that question.
+
+Colin Wynd (02:52.777)
+So a lot of it is, know, do we have the right, to me it's do we have the right data, right? It's the key aspect of technology and being able to show people the right results, right? So that's the big thing for me is do we have the right data? You you get the concept of garbage in garbage out. And anytime you apply technology, especially some of the GNI technologies, right? You've got to be able to do it.
+
+and in such a way that it produces the right results for you. And part of that is training the data, but also getting the right data, the right data at the right time for people. And I think that's where the trust is, right? And then you got to realize with some of these new technologies, you know, it's an iterative process to learn how to use these technologies. It's not you quickly apply it and that you're done, right? It's a very much an iterative
+
+You learn every time, you take that learning, you give that feedback, and then you learn some more. And that's where Teams, for example, can be a lot more effective, is you get that iterative approach on how to build up. And that's what builds up the trust on the system. Am I going to rely on this system because I've seen results, and I've seen results. We made some changes, we got some better results, make some more changes, and incrementally improve.
+
+And that's really where the trust comes in. takes time and it takes effort to build that trust. Maureen?
+
+Maureen Becker (04:27.686)
+Yeah, Colin, it's interesting listening to you talk. know, we both, in both of our companies, we have a lot of highly sensitive, highly confidential information and data flowing through our walls. At HealthMap, it's patient data because of the type of business we do. And I think about the key stakeholders who are relying on us and our business to safeguard their information. It's our...
+
+our clients, so the payers, our members, patients, and their providers. And for us, you know, it's really critical to be able to demonstrate to those key stakeholders through the work we do, through the certifications that we've obtained and maintained, you know, through our vigilance around security, through our vigilance around our data, that we take this extremely seriously. And I think that shows up.
+
+in our interactions with those groups. So, you know, when our clinicians are outreaching to members to be able to share with them with confidence that we are safeguarding all of the information that they are sharing with us and that it is not accessible to others. You know, we're able to speak to that, but also demonstrate that through that work that we continually do to keep our systems safe and secure.
+
+Anthony Matejczyk (05:51.502)
+Makes sense. know, one of the topics that comes up a lot regarding AI is this notion that machines aren't accountable, humans are accountable. And, you know, within your organizations, is that a mentality in place that, you know, the buck stops here with someone versus, you know, relying on a system?
+
+Colin Wynd (06:14.953)
+some Nuring, do you want to take that one and then I'll jump in?
+
+Maureen Becker (06:17.948)
+Yeah, Tony, 100%. Absolutely. We relied on the humans to be responsible and that can cover AI, machine learning, element of technology, but also again, just keeping our information and data safe. We know that through things like phishing schemes and attempts to access businesses information, often the weakest link
+
+is the person who is clicking on the email, responding to the phone call. So we take that really seriously and I do think it's critically important. I know that for us, we're continually relying on the humans to leverage their critical thinking skills to, know, in every single thing that they do, in every single thing that we build. That is something we, in my opinion, will never be able to replicate.
+
+with AI or a machine that is a uniquely human trait that is essential to the success of our business.
+
+Colin Wynd (07:25.191)
+Yeah, and I would agree, right? So, and you can look at just about any area where you use some machine learning or AI, there's still people in the loop that help make the critical decisions, right? If you look from application development, we're using Gen.AI tools there, we're using Gen.AI tools to test the applications, but still in the end, there's humans always involved, right?
+
+Anthony Matejczyk (07:25.314)
+Yeah.
+
+Colin Wynd (07:52.49)
+We still heavily rely on the developers to make the critical decisions or does this actually meet the business needs and does it do it in a safe and secure fashion? And then the same thing with our testing, right? There are certain things that we can automate using Gen.Eye tools and automate some of our regression testing. But there's still aspects where we still need humans to do the testing and to do the final verification.
+
+because the buck still stops with humans, right? And I think that will continue. What it will do though, is it will make people's lives more efficient, right? Just as Microsoft Word or Microsoft Excel made accountants' lives more efficient because it's easier for them to do accounting. Even IDEs made developers more efficient when they first came on the market 25 years ago, right?
+
+And the Gen.E.I. tools will just make people more efficient and more effective, right? And it increases their overall efficiency. And they'll be able to get more work done or more work with higher quality done. But it still ends up being the human factor.
+
+Anthony Matejczyk (09:07.276)
+Yeah. You know, I'm going back to a point you made earlier, Colin, around, you know, teaming. you know, Microsoft came out recently with their annual workplace index report, you know, and they surveyed, gosh, I know 31,000 people and just asked them about, you know, what is the future of the firm with AI becoming more central to operating models? And one of the...
+
+to me, interesting things was this concept that organizations are moving, not in the future, but right now, away from the concept of an org chart into what they call a work chart. And what's foundational about that is a work chart is one where you're assembling people from different functional areas to work together on a goal-based project, in many cases with AI for all intents and purposes, a member of the team.
+
+And then you're delivering and then you're disbanding and then you're once again delivering. So what that makes me think of is what are the human traits of a really good teammate? And how do we nurture those? So as leaders of teams, I know you both have built teams, you run large teams, you run teams of teams. Can you talk to me a little bit about some of the traits that you look for in the people who you know are going to
+
+you know, live in that kind of mindset, you know, currently in future state. And Maureen, I'll start with you on this one.
+
+Maureen Becker (10:39.76)
+Yeah, Tony, I think this is really interesting. one of the many exciting opportunities, I think, of AI and technology is allowing people to really spend more time doing the uniquely human, the uniquely people stuff. And I love that. And for so many reasons. When I think about teams, and especially in what you just described, I think about things like collaboration.
+
+Anthony Matejczyk (10:57.656)
+and
+
+Maureen Becker (11:08.496)
+relationships, ability to understand, to seek another's perspective, empathy. These relational skills, I think, now more than ever, are absolutely critical to the success of our teams and our companies. So, again, in that scenario you described, you're bringing people together from likely all parts of the organization. They maybe don't have
+
+a history established of working together, yet they need to quickly figure out how to do so. And I think their ability to form relationships, to speak openly and transparently in a respectful manner with each other will enable them to form as a group and unite together to deliver on those goals. So those characteristics are elements that I seek when building a team.
+
+and have found, have enabled my teams to work successfully together when they're approaching their relationships with each other from the standpoint of seeking a mutual understanding.
+
+Anthony Matejczyk (12:17.794)
+So interesting. Colin?
+
+Colin Wynd (12:20.509)
+Well, what I see for teams is there's really two strong aspects that we look for. One is, I would call it emotional intelligence, the ability to work in a team. The days of the sole individual working in a corner, producing whatever, to me are long gone, right? It's really hard to be effective, especially building a lot of quality work.
+
+So it's really being able to work in a team, being able to understand there's different personalities, everybody's in a different stage of life and teams and being able to get on well in a team, no matter what kind of team you're put into. So emotional intelligence is a huge aspect. And then I think deep subject matter expertise, especially in the business, right? I think that's the key aspect. So if you, for example, are a developer,
+
+Anthony Matejczyk (13:08.974)
+Mmm.
+
+Colin Wynd (13:16.293)
+You might be writing Java or Python. You kind of expect to understand Java or Python, how to develop applications, some design. Certain are a very good level. But also combine that with how it works in the business, right? To actually understand how your business works, right? What are the capabilities of the business to understand what the business pain points are.
+
+and to be able to work hand in hand with the business, practically side by side. So I think the two aspects there are critical. And where some of the Gen.E.I. tools really help is it really helps people focus, right? It helps people generate more code quickly. It helps people test code faster. It helps people understand what really are the business requirements.
+
+But it still needs the team to ask the questions, to understand the business, what's the strategy for the business. Maybe the business should think about this and have discussions about going in this direction or that direction. And a lot of the JNI tools can't do that, right? You basically can tell them what to do. You can ask them some maybe strategy questions, but they really aren't that great at looking out to the future, right?
+
+Anthony Matejczyk (14:25.282)
+Uh-uh.
+
+Colin Wynd (14:36.617)
+But what they can do is basically make good plans. They can help you write documents. They can help you write code. And so if you actually really understand the business and really understand how to work in a team organization, that just accelerates the team to the next level. And Gen.E.I. just helps the team be a lot more efficient and basically multiplies the effectiveness of a team of excellence.
+
+Anthony Matejczyk (14:37.038)
+Yeah.
+
+Anthony Matejczyk (15:02.99)
+Interesting, you know, I think about what you just described empathy Emotional intelligence, you know showing up as a deep subject matter expert being able to communicate and collaborate and I'm curious about a couple things from both of you one is Can these things be developed and taught? That's the first question and you can answer both at the same time if you'd like the second question is
+
+You know, how do people develop these, these, these traits? mean, where do they come from? And, so maybe Maureen, I'll start with you on both of those. So you, you have, can either, you can answer either.
+
+Maureen Becker (15:43.442)
+Okay. So I agree. These are critically important. And I do think that these traits can be developed and taught. In fact, I know they can, you know, nobody was born necessarily with these traits. think like any characteristics, there are some inherent strengths that one may possess or some areas that one might feel more excited about or interested in, but everybody has the ability to develop.
+
+these skills and I think to an obligation to continue to refine them over the course of one's life. That's part of your continual learning and development. And I think you do that through one exposure to others, really seeking to put yourself in situations where you have to practice these skills, seeking opportunities to be part of a team or a group, trying something, see if it works.
+
+asking for feedback, being vulnerable at times, which can be really hard, but you know, trying something new, maybe you don't get it right, try again. And again, ask others who maybe are more expert in it or have more experience what you could do better or differently. So I certainly think that that's a really interesting.
+
+opportunity in the workplace and one in which, you especially as an HR leader, I think a lot about our ongoing employee development, you know, and this is an area where I think technical skills always were focusing on how we develop them. Colin, you mentioned the necessity of having deep technical expertise in your area of focus, but I think this is the
+
+human skills, these traits are areas that we as companies can help support our people in their ongoing development and have an obligation to do so through our learning offerings.
+
+Colin Wynd (17:43.848)
+Yeah, and I would agree, right? To me, this is just muscle memory. You need to develop it no different than picking up a new sport such as pickleball, right? You need to practice, right? But it's what a lot of people don't do, right? You know, it's like learning the next version of Java or picking up Python, right? You got to do some training. You got to learn, right? As well as you got to do some retrospective.
+
+Anthony Matejczyk (17:54.19)
+Pickleball's hard.
+
+Colin Wynd (18:10.633)
+We do retrospective and agile on a project. What went well, what didn't go well. The same thing should be done on yourself, right? Working in teams. What didn't I do well? What interactions didn't go well? What should I have done different? And practice that, right? To me, it's just a skill that you can practice. And the more that you practice and the more that you go training and you actually understand the skill.
+
+Anthony Matejczyk (18:14.115)
+Yes.
+
+Colin Wynd (18:36.209)
+and the better off that you're going to be. To me, it's no different than what we expect from technology engineering is that, you've got to keep up with the technology. You've got to keep up with the engineering discipline. The same thing with the team. We need to look at this as this is another discipline, being able to interact in teams, cross-functional teams.
+
+Anthony Matejczyk (18:58.232)
+Hmm.
+
+Colin Wynd (19:01.673)
+teams with diverse people from different countries, With different capabilities, all coming together. A lot of people maybe with English as a second language, right? I have an accent, right? A lot of people have different accents and being able to understand people and basically taking that time. So to me, it's just another discipline. What I see is people forget about it. They get to a certain level.
+
+And I think this is where as a company and as a set of leaders that we need to make sure that people continually practice, do retrospectives on how well we work on a team. And that helps overall team get to the next level, right? We really drive team performance and it's the sum of the individuals. And if we can get people to work well together to actually then that will actually accelerate the team a lot faster.
+
+than if there's too much friction within the individuals on the team.
+
+Anthony Matejczyk (20:02.542)
+Yeah, it's almost like one plus one equals three under the right set of conditions, I'm curious, Colin, I know you work closely with ML directly in your job and AI. Are you finding that having these tools as part of your toolkit, are they another sort of force multiplier for your business?
+
+Colin Wynd (20:08.073)
+Exactly.
+
+Colin Wynd (20:27.149)
+absolutely right. So you see that in certain areas right creating documentation. It's it's fantastic right being able to ask some of our internal systems questions right being able to have like a chat interface is called a Gentic AI right. We have a lot of documents. It's very hard to find some of our documents because hey search doesn't always return the right document you're looking for the right page on.
+
+Anthony Matejczyk (20:29.122)
+Yeah.
+
+Colin Wynd (20:56.553)
+you know, SharePoint, whatever, right? Having like chat interfaces, they basically can interface into that and get you the right information, as well as, especially internal information, right? ChatGVT is great for, you know, creating the internet, but we've got a lot of sensitive information, and basically being able to find that information just makes people a lot more efficient. You don't have to spend...
+
+you know, 10 minutes, 20 minutes looking for a document, you go down to 30 seconds and you get the answer. Right? Same thing with if I can be a fullish multiplier on generating code in certain conditions, right? It helps the developer, helps our developers. You see that in the industry, generate, you know, code comments or unit test cases, which is not
+
+exciting for developers, right, to do that, right? They want to be focused on the business logic. If I can have some AI tools do a lot of that work for me, then it makes our developers happy, right? It makes our testers happy because they get to focus on testing, you know, the critical things, right, our business logic, not this little module, right? So I think that's where we get that. And then from the business aspect, right,
+
+Anthony Matejczyk (21:54.743)
+Hmm.
+
+Colin Wynd (22:18.365)
+Being able to detect fraud, right? That's a huge aspect of financial services. So being able to do that in an automated fashion, because it's really a war out there with the bad guys versus the good guys on fraud detection, right? So being able to use tools, be able to generate, to look at the fraud detection and increase that, it's great for us.
+
+Anthony Matejczyk (22:45.134)
+Thank you, Colin. And know, I think about in a different space and more in your world, you know, where you're dealing with clinical data and you're dealing with people and you're dealing with, you know, dare I say, you know, morbidity and life and death. What are some of the, I guess, watch outs or thoughts that you are and the rest of the C-suite at HealthMap are having about, you know, the role of AI in your business and some of the
+
+risk considerations, boundaries, opportunities there.
+
+Maureen Becker (23:16.498)
+Yeah, Tony, I want to really focus in on the opportunities because, listening to you share your perspective from your business, I think about Tony, as you noted, with our business interfacing with members and providers. And in some cases, this is, know, life and death situations. We have people and their family members who really can benefit greatly from our help. And so much of that is dependent upon our
+
+Anthony Matejczyk (23:28.93)
+Yeah.
+
+Maureen Becker (23:44.834)
+nurses ability to connect directly with a member, talk with them live. And, you know, as we was calling, you're talking about technology and there's so much we get from that, but it does make our businesses complicated at times. It's hard to find things because we have so much information and in different tools and systems. And I think about a world and at HealthMap, we look at the more time
+
+our nurses and our clinicians, our frontline staff can spend with our members having a real deep, authentic conversation and not spending time gathering the data or the information to prepare for that conversation, not spending time having to go through check the box activities, but rather have a really valuable conversation that is focused on the unique and specific needs of that individual.
+
+I think that's the huge opportunity of AI for us. Reducing time, Colin, as you said, with your developers. Reduce the time that it takes to prepare for those conversations by getting all the information at the fingertips of our frontline team members. Capturing the notes from the conversation so there isn't time being spent documenting a call. That can be done automatically, giving more time to
+
+to move on to the next one or spend more time coordinating the care, reaching out to those who can help that specific member. So that's what I see and our company sees as a real opportunity. But as we've been talking about with technology, there are always risks. There are always risks when you have individuals' data flowing through that technology. So that's why we're really seeking to make sure that as we...
+
+take advantage of these new tools that are available to us. We are doing so with a lot of thought and care around ensuring that we don't let any safeguards slip and that we still maintain the utmost level of security around that information in this changing environment, because it is a balance for us and that will enable us again to stay focused on the most important thing to us, our members and our providers.
+
+Anthony Matejczyk (26:06.35)
+So from both of you, I'm really hearing that humans in the loop, as they say, still, we're still very much in that model in both of your businesses.
+
+Colin Wynd (26:16.509)
+I think you'll see that across industry. It just becomes the force multiplier and this is next generation, right? And you even see it with startups, right? You know the Y Combinators, right? The competition people, right? Very small groups, right? Every single one of them. think over 85 % of the latest round of Y Combinators were all using some form of Geni or Vibe coding.
+
+Anthony Matejczyk (26:18.99)
+Yeah.
+
+Colin Wynd (26:44.361)
+to do the work, right? And that just shows that a force multiplier for small teams or large organizations.
+
+Anthony Matejczyk (26:54.52)
+Yeah, it's amazing. two final questions for you. And the first one is related to advice you would provide. You mentioned, Colin, we're seeing this across industry. What advice would you provide to other business leaders about how to think about both maintaining but also muscle building, those key human traits that we've talked about? One or two examples is fine. As they go forward and
+
+You know, the reason I ask is that it seems like every day we have a CEO of an organization issuing a manifesto about the role of AI in their new operating model, in large part because they're facing pressure to do so. So if we're asking them, say, you know, please tell us about the role of humans and what we should be focused on. What advice would you give them about what they would insert into their manifesto?
+
+Colin Wynd (27:49.738)
+I think the first one is don't panic. You see a lot of these manifestos and some are having to get walked back from that. so really, don't panic. It takes time to get there. So one, you have to start to put together a plan and then start to execute against that plan. But to me, the big thing is what is your culture of your organization?
+
+Anthony Matejczyk (27:52.407)
+Okay.
+
+Anthony Matejczyk (27:58.606)
+Indeed.
+
+Colin Wynd (28:16.873)
+because that will help drive a lot of this. Do you have a culture of investing in your employees and having your employees, the expectation of your employees to take training to actually work together, right? So to me, it really goes back to what's the culture of the organization? What's the culture that you want to develop? And then put the strategy there for how you're going to change the culture to be what it wants, right?
+
+To me, you got to invest in the employees, right? Everyone needs to take training, whether it's learning the new version of Java, whether it's taking some training on Gen.AI and how to use it to improve your Word documents or your marketing material, right? Or whether it's using it to interface through a chat interface or learning how you can apply that to your customers, customer facing, right?
+
+So really, it's putting together the training programs once you've got your culture in place, and then deciding where you're going to invest. There's always a lack of capital in any organization. Where are you going to invest to build in? What tools are you going to build? How are you going to build them? Are you going to partner with an organization? Are you going to buy a product? Are you going to build something yourself? And then from that, you can start to develop.
+
+you know, very nice roadmap of how you're to leverage this new technology. And so I think it's don't panic, focus on the culture, put together a roadmap. Maureen?
+
+Maureen Becker (29:51.43)
+Yeah, and I'll add to that. think it's kind of couched within what you said, Colin. I would say lead with a people first mentality. Your people are literally the beating heart of your organization. know, keep them at the center of everything you're thinking, doing, communicating. And I think really focusing in on what
+
+Anthony Matejczyk (29:58.798)
+Mm.
+
+Maureen Becker (30:13.534)
+is really unique about what your people do and bring to your organization and how do you support and amplify that and how are the tools, the technology, AI, kind of being positioned to support that. And I think in doing that, you're kind of doubling down on what makes people special. You're giving them the tools to do more of that.
+
+Anthony Matejczyk (30:35.446)
+Yeah.
+
+Maureen Becker (30:38.706)
+and you're keeping the emphasis, Collin, you said on the employee experience. And I think, you know, when we look outside of our organization, so often we're focused on what that customer experience looks like, the customer persona. think we can look inward in the same way and look at what's that employee experience look like? What does the employee persona, what's important to the individuals we have in our organization? And how can, when we're communicating any big changes or...
+
+Anthony Matejczyk (30:44.11)
+Hmm.
+
+Maureen Becker (31:07.558)
+information about what's to come. We keep that at the center of that communication and really focus in on how that ties into who we are, what we're about, ultimately calling, as you said, our culture.
+
+Anthony Matejczyk (31:22.04)
+Thank you, thank you. know, people in the center, it's an interesting way to kind of a, put a, a bow around this. And I guess my final question for you, are you optimistic? Are you a little pessimistic or are you a little both about the role of AI in, you know, enabling your businesses, but also, you know, the ability to maintain those human characteristics that make businesses what they are, which is
+
+people doing things for other people.
+
+Colin Wynd (31:53.533)
+Maureen, you want to take that one? Then I'll go.
+
+Anthony Matejczyk (31:55.478)
+Yeah, yeah, you, more, you had this look like I'm thinking on this one. So please. Yeah.
+
+Maureen Becker (31:59.986)
+Well, what I'm thinking is by nature, I'm an eternal optimist. So yes, Tony, I am optimistic as I often approach things, but I truly am because I think, you know, you think back over time, there's been so much new technology introduced over the years and so much really like during the course of my career. And at no point in time has the technology ever overtaken what the people do.
+
+I feel really hopeful, optimistic, and truly excited about what's to come. Because I think, how cool is it that people can do the people stuff and not spend time on things that often fall into the category of, this takes a lot of time, it's burdensome, I don't enjoy it, I don't get to spend time connecting with others, I don't get to be...
+
+a part of something bigger. Like this is I think a really interesting moment for us and for people in business and especially for leaders as we go forward. So I am certainly glass half full on this one, Tony.
+
+Anthony Matejczyk (33:10.894)
+All right.
+
+Colin Wynd (33:11.177)
+And I would agree Maureen, I'm super excited about this. This is a great technology, right? It will continue to evolve over the next few years. So it's actually nice to actually have been before Gen.AI, it's actually nice to start using some of the machine learning and AI libraries that are around. And what's really exciting is, hey, I've seen...
+
+some of what can be accomplished. And then I just see there's a huge future. There's a lot of investment going on. So it's going to continue to change and evolve. So that to me is exciting, right? Anytime you have a new technology, this drive and change, that just leads to great opportunities for everybody involved, right? It's great to always learn new things. And it's great to see how the impact is going to change organizations.
+
+And part of my role is to help organizations adopt that technology to actually come ahead. It's going to continue to evolve, as I keep saying. But it's going to help companies that really embrace this technology. And how do you do that is through the people.
+
+Anthony Matejczyk (34:25.774)
+Yes, yeah. Well, I want to thank you both for setting a very positive tone for this podcast series. You are the first in what will, believe, several episodes will explore a lot of the issues that we've talked about. And so really, I appreciate your leadership and look forward to hearing more from you as in your comments as you hear more of these episodes. So thank you very much, both of you.
+
+Maureen Becker (34:53.062)
+Thank you, Tony. Bye.
+
+Colin Wynd (34:53.193)
+Great, thanks, bye.
+
+Anthony Matejczyk (34:55.331)
+Bye bye.
+
